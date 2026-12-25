@@ -11,7 +11,7 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 
 1. História: fonte dupla para cada facto, guardada em `fontes.md`. O que não confirmar, corte.
 2. Roteiro até 90 palavras: absurdo na primeira frase, lugar e ano, problema a crescer, "só que", surpresa no fim.
-3. Voz: a pessoa grava. Sem gravação, voz-guia: `espeak-ng -v pt-br -s 185 -g 1 -f fala.txt -w som/voz-guia.wav` (números por extenso em `fala.txt`).
+3. Voz: a pessoa grava. Sem gravação, voz neural: `voz_neural.py alex falas.tsv som/voz-guia.wav` (instruções no topo do ficheiro; exemplo em `historias/cacareco/falas.tsv`). Não use o espeak: a voz robótica foi rejeitada.
 4. `historia.sh voz` dá o quadro de cada palavra e o `NQ`. Câmera, expressão e efeito marcam-se por esses quadros. Voz nova muda os tempos: refaça as marcas.
 5. `prova` com 3 a 6 quadros por cena, incluindo o quadro de cada troca. Um agente crítico, no máximo duas rodadas.
 6. `medir`, `som`, `rascunho`; só depois `final`.
@@ -29,6 +29,10 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 - Plateia à frente da lente: só nos lados (|x| > 1,6). `turma` retira quem tapa; atores soltos, não.
 - Objeto espalhado numa mesa: some a meia largura do objeto antes de escolher o intervalo.
 - Placa que a narração cita tem de estar inteira e em foco (`fo`) nesse quadro.
+
+## Trocar só a voz
+
+Se cada fala começar no mesmo tempo da antiga, as imagens servem: `voz`, `som` e `final` refazem apenas som e legenda, em poucos minutos, desde que `_obra/final` ainda exista e nenhum `.hpp`/`.cpp` tenha mudado.
 
 ## Linux
 
