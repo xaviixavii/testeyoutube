@@ -11,7 +11,7 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 
 1. História: fonte dupla para cada facto, guardada em `fontes.md`. O que não confirmar, corte.
 2. Roteiro até 90 palavras: absurdo na primeira frase, lugar e ano, problema a crescer, "só que", surpresa no fim.
-3. Voz: a pessoa grava. Sem gravação, voz neural: `voz_neural.py alex falas.tsv som/voz-guia.wav` (instruções no topo do ficheiro; exemplo em `historias/cacareco/falas.tsv`). Não use o espeak: a voz robótica foi rejeitada.
+3. Voz: a pessoa grava. Sem gravação, voz neural: `voz_neural.py alex falas.tsv som/voz-guia.wav` (instruções no topo do ficheiro; exemplo em `historias/cacareco/falas.tsv`). Não use o espeak: a voz robótica foi rejeitada. Voz escolhida para a Cacareco: `cadu`. Para soar menos robótica: 5 a 9 tomadas por frase, ficar com a mais clara e de entoação mais variada, velocidade entre 0,92 e 1,15, um pouco de graves e de sala no fim. A faixa pronta está em `historias/cacareco/som/voz-cadu.m4a` (serve no comando `voz`).
 4. `historia.sh voz` dá o quadro de cada palavra e o `NQ`. Câmera, expressão e efeito marcam-se por esses quadros. Voz nova muda os tempos: refaça as marcas.
 5. `prova` com 3 a 6 quadros por cena, incluindo o quadro de cada troca. Um agente crítico, no máximo duas rodadas.
 6. `medir`, `som`, `rascunho`; só depois `final`.

@@ -29,7 +29,8 @@ def motor(voz, base):
     else:
         d = base / f"vits-piper-pt_BR-{voz}-medium"
         m = so.OfflineTtsModelConfig(num_threads=2, vits=so.OfflineTtsVitsModelConfig(
-            model=str(d / f"pt_BR-{voz}-medium.onnx"), tokens=str(d / "tokens.txt"), data_dir=str(d / "espeak-ng-data")))
+            model=str(d / f"pt_BR-{voz}-medium.onnx"), tokens=str(d / "tokens.txt"), data_dir=str(d / "espeak-ng-data"),
+            noise_scale=.9, noise_scale_w=1.0))  # entoação mais solta que o padrão (.667, .8)
     return so.OfflineTts(so.OfflineTtsConfig(model=m)), KOKORO.get(voz, 0)
 
 
