@@ -9,6 +9,8 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 
 ## Fluxo
 
+Duração pedida pelo dono do canal: **45 a 60 segundos** (cerca de 145 a 155 palavras com o Cadu). A história pode ser de fora do Brasil; nesse caso, avisar.
+
 1. História: fonte dupla para cada facto, guardada em `fontes.md`. O que não confirmar, corte.
 2. Roteiro até 90 palavras: absurdo na primeira frase, lugar e ano, problema a crescer, "só que", surpresa no fim.
 3. Voz: a pessoa grava. Sem gravação, `voz_chatterbox.py` (grátis, voz real do Cadu com emoção; instruções no topo). O `voz_neural.py` (Piper, Kokoro) serve só para rascunho: soou robótico, mesmo com o tom ajustado à mão. Não use o espeak. Exemplo de tempos em `historias/cacareco/falas.tsv`; faixa pronta em `historias/cacareco/som/voz-cadu.m4a` (serve no comando `voz`).
@@ -60,6 +62,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Em `historias/cacareco`: `cidade`, `palanque`, `sala`, `urna` e `mesa_` (`lugares.hpp`); `cedula`, `placa` e `carimbo` (`personagens.hpp`).
 
 - Em `historias/voo375`: `aviao` (`aviao.hpp`, com caras nas janelas, rodas e volta completa), `ceu_aberto`, cabine de passageiros e do piloto, Palácio do Planalto, pista, gabinete (`lugares.hpp`), `quepe3`.
+- Em `historias/danca` (praga da dança, 1518): praça medieval com casas enxaimel e catedral (`praca`, 3 horas do dia), palco com faixa, sala de médicos, santuário, carroça que anda e sapatos em 3D (`sapato3`) em `lugares.hpp`; `dancando(...)`, que gera a dança de qualquer boneco no compasso, e multidão de 400 em `personagens.hpp`
 
 ## Correções que já custaram uma prova
 
