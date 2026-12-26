@@ -16,6 +16,19 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 5. `prova` com 3 a 6 quadros por cena, incluindo o quadro de cada troca. Um agente crítico, no máximo duas rodadas.
 6. `medir`, `som`, `rascunho`; só depois `final`.
 
+## Prender nos primeiros segundos
+
+Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos números do próprio canal. São pistas, não garantias. Exemplo completo: `historias/voo375`.
+
+- Quadro 0: um objeto absurdo e uma cara, já em movimento. Nada de paisagem nem de logótipo.
+- A coisa impossível acontece antes de 1,5 s. Lugar e ano só depois do gancho.
+- Segunda frase curta que abre uma pergunta ("E foi de propósito."), respondida só perto do fim.
+- Cenário novo a cada 2 a 4 s; na mesma cena, um acontecimento novo a cada 1,5 s.
+- Fala perto de 2,5 a 3 palavras por segundo, com silêncios de dentro cortados a 0,13 s.
+- Um golpe tardio (aqui, o agradecimento 35 anos depois) e última frase que emenda na primeira, com `NQ` poucos quadros depois da última palavra.
+- Escolha do tema: veja as vistas de vários vídeos sobre a mesma história. Um recorde antigo com dezenas de cópias paradas é tema gasto; vários êxitos recentes é procura viva.
+- Morte real: não a esconda. Se não couber na narração, a frase não pode mentir ("todos os **passageiros**") e a descrição conta.
+
 ## Voz do Cadu: escolher tomadas
 
 - Gere 5 a 9 tomadas por fala e só aceite as que a transcrição entende por completo. Repita a prova **depois de montar, com a música**: esticar 1 a 2% já estragou "encheu as urnas" e "numa rinoceronte".
@@ -46,7 +59,15 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 - `biblioteca/rino.hpp`: a rinoceronte (anda, pula, fala, pisca, faixa, coroa de flores). Molde para outros bichos de quatro patas: troque os contornos `corpo` e `cab`.
 - Em `historias/cacareco`: `cidade`, `palanque`, `sala`, `urna` e `mesa_` (`lugares.hpp`); `cedula`, `placa` e `carimbo` (`personagens.hpp`).
 
+- Em `historias/voo375`: `aviao` (`aviao.hpp`, com caras nas janelas, rodas e volta completa), `ceu_aberto`, cabine de passageiros e do piloto, Palácio do Planalto, pista, gabinete (`lugares.hpp`), `quepe3`.
+
 ## Correções que já custaram uma prova
+
+- Mundo de cabeça para baixo: a rotação da câmera é o 5.º valor da `Chave`, em graus. O boneco só roda junto com `.tombo(1e6)` **e** `.box({-5, 5, -5, 5})`; sem a caixa, as cabeças são cortadas. Câmera abaixo do chão: `.chao = -999`.
+- `E(fora, frente, cima)` com três números: `fora` positivo é para fora nos dois braços. Negativo cruza o braço no peito.
+- `olhar` para um ponto muito ao lado vira a cabeça e o cabelo tapa a cara. Deixe `nullptr` e use `vira` e `Cara(...).g(x, y)`.
+- Quepe com câmera baixa tapa os olhos: baixe a cara com `s(.07)`.
+- Nome estrangeiro que a transcrição não entende ("Boeing"): troque a palavra, não insista em tomadas.
 
 - Título na tela com letreiro 3D na cena: ponha o título em y perto de 290, acima da placa.
 - `titulo` some nos últimos 6 quadros: acabe-o 6 quadros depois da palavra importante.
