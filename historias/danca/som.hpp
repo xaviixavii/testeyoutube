@@ -6,7 +6,7 @@ namespace audio {
 /// caixinha de musica desafinada
 inline Som caixinha(double m, double d, double v, const Op& o) { return celesta(m + .18 * std::sin(m * 3.1), d, v, o); }
 inline void som(Mesa& M) {
-  M.pancadas = {{SANGUE, 5, .7}, {QUATRO + 8, 8, 1.}, {DESMAIA + 8, 5, .8}, {QUINZE, 6, .9}}; M.cam = -14; auto& X = M.X; auto seg = [](int a, int b) { return (b - a) / 30. + .3; };
+  M.pancadas = {{SANGUE, 5, .7}, {QUATRO + 2, 8, 1.}, {DESMAIA + 8, 5, .8}, {QUINZE, 6, .9}}; M.cam = -14; auto& X = M.X; auto seg = [](int a, int b) { return (b - a) / 30. + .3; };
   X.amb(norm(vento(seg(0, T_C), 1, 180, 600)), 0, T_C, -29); X.amb(norm(gente_(seg(T_C, T_D), 14, 2)), T_C, T_D, -32); X.amb(norm(vento(seg(T_D, T_E), 3, 160, 520)), T_D, T_E, -24); X.amb(norm(gente_(seg(T_E, T_G), 26, 4)), T_E, T_G, -27); X.amb(norm(gente_(seg(T_G, T_H), 26, 5)), T_G, T_H, -30); X.amb(norm(crepita(seg(T_F, T_H), 40, 1)), T_F, T_H, -33);
   X.amb(norm(crepita(seg(T_H, T_J), 30, 2)), T_H, T_J, -31); X.amb(norm(gente_(seg(T_J, T_L), 26, 7)), T_J, T_L, -28); X.amb(norm(vento(seg(T_L, T_M), 8, 140, 480)), T_L, T_M, -21); X.amb(norm(vento(seg(T_M, T_N), 9)), T_M, T_N, -29); X.amb(norm(rolar(seg(T_M, T_N), 3)), T_M, T_N, -25); X.amb(norm(vento(seg(T_O, T_P), 11, 140, 460)), T_O, T_P, -22);
   // pes no chao de pedra
@@ -16,7 +16,7 @@ inline void som(Mesa& M) {
   X(sino(67, 3.0), ANO - 2, -15); X(sino(62, 3.0), ANO + 18, -18); X(passa(1.3, .5, 260, 1200, .8, 4), T_C + 2, -16);
   // D: a musica foi cortada; so pes, vento e coracao
   X(freada(.35, 2), T_D - 2, -19); X(estalo(300, 900), T_D + 5, -15); X(estalo(340, 1000), FESTA - 3, -15); for (int q = ROSTO - 10; q < T_E; q += 19) { X(baque(.28, 54, q), q, -9); X(baque(.24, 48, q + 1), q + 5, -12); }
-  for (int q = T_E + 8; q < TRINTA + 4; q += 3) X(pop(700, 900), q, -25, q % 2 ? .2 : -.2); X(tinido(1700, 1.0), TRINTA + 5, -16); for (int q = T_F + 4; q < QUATRO + 9; q += 2) X(pop(560, 820), q, -24, q % 4 ? .2 : -.2); X(timpano(38, 1.6, 1, Op{}), QUATRO + 10, -7); X(baque(.9, 40, 5), QUATRO + 10, -7); X(espanto(1.1, 6), QUATRO + 10, -18);
+  for (int q = T_E + 8; q < TRINTA + 4; q += 3) X(pop(700, 900), q, -25, q % 2 ? .2 : -.2); X(tinido(1700, 1.0), TRINTA + 5, -16); for (int q = T_F + 4; q < QUATRO + 3; q += 2) X(pop(560, 820), q, -24, q % 4 ? .2 : -.2); X(timpano(38, 1.6, 1, Op{}), QUATRO + 4, -7); X(baque(.9, 40, 5), QUATRO + 4, -7); X(espanto(1.1, 6), QUATRO + 4, -18);
   X(gemido(.8, 100, 1.4, 3), DESMAIA - 4, -18); X(assobio_cai(.4, 1300, 420), DESMAIA - 2, -23); X(baque(.6, 50, 7), DESMAIA + 8, -7); X(zunido(.35, 500, 1800, 4), LEVANTA, -18); X(baque(.4, 60, 8), VOLTA, -10);
   X.amb(norm(filtra(bolinha(.3), {})), 0, 1, -90); for (int q = T_H + 4; q < T_J - 4; q += 5) X(bolinha(.12 + .02 * (q % 3), q), q, -24, .1); X(vapor(1.0, 3), QUENTE - 4, -20); X(tinido(2300, .7), QUENTE + 6, -19); X(risada(1.0, 3), MAIS + 10, -22, -.2); X(baque(.4, 58, 9), MAIS + 4, -10);
   X(viva(1.2, 5), BANDA + 6, -20); X(aplauso(1.0, 6), BANDA + 8, -24); for (int d : {-32, -20, -12}) for (int k = 0; k < 3; k++) X(madeira(240 + 20 * k, .2, k), PUXOU + d + k * 6, -16, d == -20 ? .3 : -.3); X(espanto(.8, 8), PUXOU + 4, -19);
@@ -40,6 +40,6 @@ inline void som(Mesa& M) {
   { auto& s = M.musica(15, T_L); s.ac("cordas", arco, 0, "D2 A2 Eb3", max(3., (T_M - T_L) / 15. - .5), como(.6, -18)); }
   { auto& s = M.musica(15, T_M); int n = (T_N - T_M) / 15; for (int i = 0; i < n; i++) { s.toca("perc", bumbo, i, {}, 0, i % 2 ? .4 : .8, -17); s.ac("dedo", viola, i, i % 8 < 4 ? "D3 A3 D4" : "Bb2 F3 D4", .8, como(.6, -18), .03); } s.mel("sopro", assobio, 0, "D5:1 F5:1! E5:.5 D5:.5 C5:1 D5:2!", como(1, -22, .15, -8), 0); }
   { auto& s = M.musica(15, T_N); double L = (T_O - T_N) / 15.; s.ac("cordas", arco, 0, "D3 A3 D4 F4", L * .55, como(.6, -17)); s.ac("cordas", arco, L * .55, "D3 A3 D4 F#4", L * .45, como(.7, -16)); }
-  { auto& s = M.musica(15, T_O); s.mel("sino", caixinha, .5, "D6:.5! F6:.5 E6:.5 D6:.5 A5:1! Bb5:.5 A5:.5 G5:1! Eb6:.5 D6:1!", como(1, -15), 0); auto& t = M.musica(15, T_P); t.mel("sino", caixinha, 0, "D6:.5! F6:.5 E6:.5 D6:.5 A5:1! Eb6:1 D6:1", como(1, -18), 0); t.ac("cordas", arco, 0, "D2 Eb2 A2", max(2., (NQ - T_P) / 15.), como(.6, -18)); }
+  { auto& s = M.musica(15, T_O); s.mel("cel", caixinha, .5, "D6:.5! F6:.5 E6:.5 D6:.5 A5:1! Bb5:.5 A5:.5 G5:1! Eb6:.5 D6:1!", como(1, -15), 0); auto& t = M.musica(15, T_P); t.mel("cel", caixinha, 0, "D6:.5! F6:.5 E6:.5 D6:.5 A5:1! Eb6:1 D6:1", como(1, -18), 0); t.ac("cordas", arco, 0, "D2 Eb2 A2", max(2., (NQ - T_P) / 15.), como(.6, -18)); }
 }
 }  // namespace audio

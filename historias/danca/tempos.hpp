@@ -1,9 +1,12 @@
 // tempos.hpp : os quadros que mandam em tudo (30 por segundo). Saem do comando "voz". Voz nova: mude aqui.
 #pragma once
-const int PARAR = 78, T_B = 100, DORMIR = 130, SANGUE = 180;
-const int T_C = 205, ANO = 225, T_D = 270, FESTA = 310, ROSTO = 345;
-const int T_E = 385, TRINTA = 430, T_F = 475, QUATRO = 500;
-const int T_G = 550, DESMAIA = 565, LEVANTA = 590, VOLTA = 615;
-const int T_H = 650, QUENTE = 720, T_I = 760, MAIS = 810;
-const int T_J = 840, BANDA = 905, T_K = 940, PUXOU = 975, T_L = 1020, QUINZE = 1075;
-const int T_M = 1120, T_N = 1220, VERMELHOS = 1260, PARARAM = 1310, T_O = 1330, T_P = 1420, PE = 1465, NQ = 1530;
+const int PARAR = 74, T_B = 96, DORMIR = 137, SANGUE = 198;                        // "mais parar!" | comer, dormir, "sangravam"
+const int T_C = 223, ANO = 259;                                                    // Estrasburgo, "1518"
+const int T_D = 305, FESTA = 350, ROSTO = 394;                                     // "Nao tinha musica", "festa", "rosto dela"
+const int T_E = 458, TRINTA = 508, T_F = 551, QUATRO = 592;                        // "30 pessoas" | "400"
+const int T_G = 622, DESMAIA = 641, LEVANTA = 669, VOLTA = 698;                    // cai, levanta, volta
+const int T_H = 729, QUENTE = 798, T_I = 827, MAIS = 883;                          // "sangue quente" | "ainda mais"
+const int T_J = 909, BANDA = 1002, T_K = 1011, PUXOU = 1034;                       // "uma banda" | "puxou"
+const int T_L = 1080, QUINZE = 1136;                                               // "15 mortos por dia"
+const int T_M = 1178, T_N = 1308, VERMELHOS = 1354, PARARAM = 1413;                // carroca | sapatos vermelhos, "pararam"
+const int T_O = 1446, T_P = 1548, PE = 1596, NQ = 1662;                            // ninguem sabe | "o seu pe"

@@ -56,7 +56,7 @@ inline void cena_E(Quadro& Q, int q) {
 // ------------------------------------------------------------------ F: quatrocentas
 inline void cena_F(Quadro& Q, int q) {
   static const auto M = multidao(*Q.P, espalha(-7.6, 7.6, -4.4, 18, 1.28, 1.25, 8), T_F - 9, T_G + 9, 2, .60, .06, 2.2); static const Ator t("trof", V3(0, -5.3, 0), dancando(T_F - 9, T_G + 9, 0, 7.5, 1.1), pavor(T_F - 9, T_G + 9), T_F - 9, T_G + 9, troffea());
-  pinta(Q, q, M, t); titulo(Q, q, T_F + 2, T_G - 1, fmt("%d", int(conta(q, T_F + 3, QUATRO + 10, 34, 400))), V2{540, 340}, 290, q > QUATRO + 10 ? "#FF4A3E" : "#FFFFFF");
+  pinta(Q, q, M, t); titulo(Q, q, T_F + 2, T_G - 1, fmt("%d", int(conta(q, T_F + 3, QUATRO + 4, 34, 400))), V2{540, 340}, 290, q > QUATRO + 4 ? "#FF4A3E" : "#FFFFFF");
 }
 // ------------------------------------------------------------------ G: cai, levanta e volta
 inline void cena_G(Quadro& Q, int q) {
