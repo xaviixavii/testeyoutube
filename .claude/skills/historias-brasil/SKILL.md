@@ -35,7 +35,8 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 
 - Nome: **Brasil, Nem Te Conto**. Lema: "Histórias reais que parecem mentira".
 - Mascote: o contador de histórias de chapéu de palha (`personagem("pal")`, cara `susto`). Cores: verde #009C3B, amarelo #FFD21E, azul #2447C8, contorno `TR`.
-- `canal/perfil2.cpp` faz a foto (1600 x 1600, corte redondo) e `canal/banner.cpp` o banner (2560 x 1440; o essencial nos 1546 x 423 do centro). O comando está no topo de cada um.
+- `canal/perfil2.cpp` faz a foto (1600 x 1600, corte redondo) (comando no topo). `canal/banner.sh` faz o banner (`canal/banner.cpp`, 2560 x 1440, JPG até 6 MB; o essencial nos 1546 x 423 do centro).
+- Nada de fundo liso, raios e cabeças soltas: o autor achou que parecia feito por IA. Arte do canal é uma cena 3D iluminada, com objetos e letras físicas, sombras e desfoque.
 - Título do short: a pergunta, com a palavra absurda em maiúsculas. Descrição: facto e ano, desfecho, pergunta ao público, convite a inscrever-se, aviso de voz por IA, hashtags. Português do Brasil.
 
 ## Biblioteca
