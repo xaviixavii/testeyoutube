@@ -1,4 +1,4 @@
-// Abertura de 3 s da Cacareco: a pergunta, com a rinoceronte a cair na sala na palavra dela (quadro 58).
+// Abertura de 3 s da Cacareco: a pergunta, com a rinoceronte a cair na sala na palavra dela (quadro 45).
 #include "historia.hpp"
 #include "../cacareco/personagens.hpp"
 #include "cena.hpp"
