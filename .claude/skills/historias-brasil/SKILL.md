@@ -1,6 +1,6 @@
 ---
 name: historias-brasil
-description: Faz shorts verticais de histórias reais e absurdas do Brasil, no visual da Cacareco (boneco 2D em mundo 3D, por código em C++). Use quando pedirem uma nova história para o canal, mudar a da Cacareco, trocar a voz-guia por uma gravação ou renderizar o vídeo final.
+description: Faz shorts verticais de histórias reais e absurdas do Brasil, no visual da Cacareco (boneco 2D em mundo 3D, por código em C++). Use quando pedirem uma nova história para o canal "Brasil, Nem Te Conto", mudar a da Cacareco, trocar ou melhorar a voz, pôr uma pergunta na abertura, fazer título, descrição, foto de perfil ou banner do canal, ou renderizar o vídeo final.
 ---
 
 # Histórias do Brasil
@@ -16,7 +16,31 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 5. `prova` com 3 a 6 quadros por cena, incluindo o quadro de cada troca. Um agente crítico, no máximo duas rodadas.
 6. `medir`, `som`, `rascunho`; só depois `final`.
 
+## Voz do Cadu: escolher tomadas
+
+- Gere 5 a 9 tomadas por fala e só aceite as que a transcrição entende por completo. Repita a prova **depois de montar, com a música**: esticar 1 a 2% já estragou "encheu as urnas" e "numa rinoceronte".
+- `medir_voz.py` dá a semelhança com o Cadu real e o tom do fim de cada tomada. Primeiro clareza, depois semelhança.
+- Prefira a tomada que cabe no tempo sem acelerar.
+- Só clone vozes doadas (como a do Cadu) ou com autorização de quem fala.
+
+## Pergunta na abertura
+
+- Texto só com `?`. Com `...` ou `?!` a voz faz pausa e cai no fim: soa a exclamação.
+- Gere umas 20 tomadas e escolha com `medir_voz.py` uma que **suba no fim** (+5 meios-tons ou mais). Um "?" na transcrição não prova nada.
+- Ênfase: alongar a palavra 12% e subir 2,5 dB. Não acentue a primeira sílaba.
+- A cena é uma história à parte (`historias/cacareco-abertura`): `QR` é o quadro em que começa a palavra forte, e tudo se marca a partir dele. Mude `QR` e `NQ` quando a voz mudar.
+- Juntar sem renderizar o filme outra vez: `ffmpeg -f concat` com `-c:v copy` nos dois mp4; o som refaz-se a partir dos dois `som/mix.wav`, com a abertura cortada em NQ/30 s. Espere o render acabar antes de juntar.
+
+## Identidade do canal
+
+- Nome: **Brasil, Nem Te Conto**. Lema: "Histórias reais que parecem mentira".
+- Mascote: o contador de histórias de chapéu de palha (`personagem("pal")`, cara `susto`). Cores: verde #009C3B, amarelo #FFD21E, azul #2447C8, contorno `TR`.
+- `canal/perfil2.cpp` faz a foto (1600 x 1600, corte redondo) e `canal/banner.cpp` o banner (2560 x 1440; o essencial nos 1546 x 423 do centro). O comando está no topo de cada um.
+- Título do short: a pergunta, com a palavra absurda em maiúsculas. Descrição: facto e ano, desfecho, pergunta ao público, convite a inscrever-se, aviso de voz por IA, hashtags. Português do Brasil.
+
 ## Biblioteca
+
+- `biblioteca/bandeira.hpp`: `bandeira(m, centro, largura)`, bandeira do Brasil 3D para a parede. Não ponha balões nem o ator à frente dela.
 
 - `biblioteca/rino.hpp`: a rinoceronte (anda, pula, fala, pisca, faixa, coroa de flores). Molde para outros bichos de quatro patas: troque os contornos `corpo` e `cab`.
 - Em `historias/cacareco`: `cidade`, `palanque`, `sala`, `urna` e `mesa_` (`lugares.hpp`); `cedula`, `placa` e `carimbo` (`personagens.hpp`).
