@@ -3,7 +3,7 @@
 #include "aviao.hpp"
 #include "../../.claude/skills/historias-brasil/biblioteca/bandeira.hpp"
 inline const V3 SOL{-.50, .55, -.66}, SOL_POR{.35, -.45, -.42};
-inline double giro_H(double q) { double t = (q - (GIRA - 10)) / (NOAR + 8. - (GIRA - 10)); return 2 * PI * bez(limita(t, 0., 1.), {.45, 0, .3, 1}); }      // volta inteira
+inline double giro_H(double q) { double t = (q - (GIRA - 10)) / (NOAR + 8. - (GIRA - 10)); return 2 * PI * bez(limita(t, 0., 1.), {.45, 0, .3, 1}) - .34 * suav((q - T_H - 14) / 22.) * (1 - suav((q - GIRA + 10) / 10.)); }      // volta inteira
 inline double giro_A(double q) { return PI * (.05 + .95 * bez(limita((q - 5) / (CABECA + 1.), 0., 1.), {.35, .05, .3, 1})) + .05 * std::sin(q * .16) * suav((q - CABECA) / 8.); }
 /// ceu com nuvens que passam: o aviao fica, o mundo corre
 inline void ceu_aberto(Mundo& m, int sem, double vel, double rot = 60) {
