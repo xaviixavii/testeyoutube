@@ -10,5 +10,5 @@ Historia historia() {
   p("medico1", "barba", terno({"#6A4A8A", "#4A2E6A", "#382252", "#221436"}), "plana", "#D8D4DA", "#A8A2AC"); EL()["medico1"].barba = "#E4E0E6"; p("medico2", "leitor", terno({"#3E6A5A", "#264C40", "#1C3A32", "#10241E"}), "plana2", "#5A3A24", "#3A2418");
   p("musico1", "ajud", simples({"#F0705A", "#C83E34", "#A02E2A", "#6A1A1C"}, "#3A2820"), "capazul", "#5A3A24", "#3A2418"); p("musico2", "marrom", simples({"#6AC08A", "#3A9460", "#2C764C", "#184A2E"}, "#3A2820"), "aba", "#3A2A24", "#221814"); p("musico3", "marrom", simples({"#8A7AD8", "#5E4EB0", "#4A3C90", "#2E2460"}, "#3A2820"), "plana", "#D8A04A", "#A0702A");
   EL()["pal"] = Personagem(personagem("pal")).usa("palheta");
-  return {.nq = NQ, .clipes = cenas(), .emendas = trocas(), .som = audio::som};
+  return {.nq = NQ + (getenv("CAUDA") ? atoi(getenv("CAUDA")) : 0), .clipes = cenas(), .emendas = trocas(), .som = audio::som};
 }

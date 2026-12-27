@@ -9,4 +9,6 @@ const int T_H = 729, QUENTE = 798, T_I = 827, MAIS = 883;                       
 const int T_J = 909, BANDA = 1002, T_K = 1011, PUXOU = 1034;                       // "uma banda" | "puxou"
 const int T_L = 1080, QUINZE = 1136;                                               // "15 mortos por dia"
 const int T_M = 1178, T_N = 1308, VERMELHOS = 1354, PARARAM = 1413;                // carroca | sapatos vermelhos, "pararam"
-const int T_O = 1446, T_P = 1548, PE = 1596, NQ = 1662;                            // ninguem sabe | "o seu pe"
+const int T_O = 1446, T_P = 1548, NQ = 1640;                                       // ninguem sabe | "So se sabe que, de repente, no meio da rua..."
+// O filme e um anel: o quadro NQ e o quadro 0. A cena A comeca antes do zero (quadros negativos) e esses quadros sao o fim do filme (cena P).
+const int LO = T_P - 9 - NQ, PE = -56;                                             // comeco da cena A | o pe comeca a mexer sozinho

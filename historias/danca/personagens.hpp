@@ -22,10 +22,12 @@ inline vector<Ator> multidao(const Clipe& C, const vector<V3>& P, double q0, dou
 /// lugares espalhados sem ficar em fila
 inline vector<V3> espalha(double x0, double x1, double y0, double y1, double dx, double dy, int sem) { Sorte r(uint64_t(sem) + 9); vector<V3> P; int j = 0; for (double y = y0; y <= y1; y += dy, j++) for (double x = x0 + (j % 2) * dx / 2; x <= x1; x += dx) P.push_back({x + r.entre(-.24, .24) * dx, y + r.entre(-.25, .25) * dy, 0}); return P; }
 // ------------------------------------------------------------------ A: o gancho
-inline void cena_A(Quadro& Q, int q) {
-  static const Ator t("trof", [](double x) { return V3(.22 * std::sin(x * .10), .10 * std::sin(x * .07), 0); }, dancando(-8, T_B + 9, 1, 7.5, 1.15), {{-9, PAV}, {24, "susto"}, {46, "medo"}, {PARAR, PAV}}, -9, T_B + 9, troffea());
-  static const auto V = [&] { vector<Ator> A; int i = 0; for (V3 p : {V3(-2.5, 3.0, 0), V3(1.75, 3.4, 0), V3(2.7, 3.9, 0), V3(-1.5, 4.6, 0)}) { A.emplace_back(POVO[size_t(i * 3 + 1) % 12], Caminho(p), Gestos{{-9, G().r(p.x < 0 ? 30 : -30)}, {30 + i * 9, G().E(.3, .5, .15).D(.3, .5, .15).inc(i % 2 ? 6 : -6)}}, vector<CaraEm>{{-9, "confuso"}, {30 + i * 9, "susto"}}, -9, T_B + 9, Op().U(.60).sem(i * 5).olhar({{-9, V3(0, 0, 1.5)}}).apaga(.2)); i++; } return A; }();
-  pinta(Q, q, V, t); titulo(Q, q, -30, 40, "HISTÓRIA REAL", V2{540, 330}, 140, "#FFFFFF"); titulo(Q, q, PARAR - 20, T_B - 2, "NÃO PARA!", V2{540, 330}, 185, "#FF4A3E");
+inline void cena_A(Quadro& Q, int q) {   // de LO a -1 e o fim do filme: ela esta parada, o pe mexe sozinho, e no zero ja danca
+  static const Ator t = [] {
+    Gestos g; g[LO - 40] = G().E(-.40, .95).D(.40, .95); for (int k = 0; PE + k * 5 < -24; k++) g[PE + k * 5] = (k % 2 ? G().pD(.17, 0) : G().pD(.30, -.20)).ramp(3); g[PE + 12].E(.50, .3, .10).D(.50, .3, .10).inc(-4); danca(g, -23, T_B + 9, 1, 7.5, 1.15);
+    return Ator("trof", [](double x) { double k = suav((x + 34) / 26.); return V3(.22 * std::sin(x * .10) * k, .10 * std::sin(x * .07) * k, 0); }, g, {{LO, "calmo"}, {PE + 4, Cara("confuso").g(.1, .95)}, {PE + 20, Cara("susto").g(.1, .9)}, {-22, PAV}, {24, "susto"}, {46, "medo"}, {PARAR, PAV}}, LO, T_B + 9, troffea().pisca(false)); }();
+  static const auto V = [&] { vector<Ator> A; int i = 0; for (V3 p : {V3(-2.5, 3.0, 0), V3(1.75, 3.4, 0), V3(2.7, 3.9, 0), V3(-1.5, 4.6, 0)}) { A.emplace_back(POVO[size_t(i * 3 + 1) % 12], Caminho(p), Gestos{{LO, G().r(p.x < 0 ? 30 : -30)}, {30 + i * 9, G().E(.3, .5, .15).D(.3, .5, .15).inc(i % 2 ? 6 : -6)}}, vector<CaraEm>{{LO, "calmo"}, {-20 + i * 4, "confuso"}, {30 + i * 9, "susto"}}, LO, T_B + 9, Op().U(.60).sem(i * 5).olhar({{LO, V3(0, 0, 1.5)}}).apaga(.2)); i++; } return A; }();
+  pinta(Q, q, V, t); titulo(Q, q, -12, 40, "HISTÓRIA REAL", V2{540, 330}, 140, "#FFFFFF"); titulo(Q, q, PARAR - 20, T_B - 2, "NÃO PARA!", V2{540, 330}, 185, "#FF4A3E");
 }
 // ------------------------------------------------------------------ B: comer, dormir, pes
 inline void pao(Canvas& c, const EmCena& e) { V2 a = e.D; c.save(); c.translate(a.x, a.y - .05); cheio(c, el(0, .04, .30, .07), F("#C8CCD8"), .03); cheio(c, el(-.03, -.06, .20, .11), F(gl({0, -.16}, {0, .05}, {"#F0B860", "#B8703A"})), .03); for (double x : {-.12, -.03, .06}) c.drawLine(x, -.12, x + .04, -.04, S(.02, "#8A4E28")); c.restore(); }
@@ -103,8 +105,3 @@ inline void cena_N(Quadro& Q, int q) {
 }
 // ------------------------------------------------------------------ O: ninguem sabe
 inline void cena_O(Quadro& Q, int q) { titulo(Q, q, T_O + 10, T_P - 2, "POR QUÊ?", V2{540, 340}, 210); }
-// ------------------------------------------------------------------ P: o seu pe
-inline void cena_P(Quadro& Q, int q) {
-  static const Ator p = [] { Gestos g; g[T_P - 40] = G().E(-.40, .95).D(.40, .95); for (int k = 0; k < 40; k++) { int a = PE - 6 + k * 5; if (a > NQ - 20) break; g[a] = (k % 2 ? G().pD(.17, 0) : G().pD(.30, -.20)).ramp(3); } g[PE + 8].E(.50, .3, .35).D(.50, .3, .35).inc(-4); danca(g, NQ - 20, NQ + 9, 1, 7.5, 1.1); return Ator("pal", V3(0, 0, 0), g, {{T_P - 9, "fala"}, {PE - 2, Cara("confuso").g(.1, .95)}, {PE + 16, Cara("susto").g(.1, .9)}, {NQ - 18, PAV}}, T_P - 9, NQ + 9, Op().U(.62).sem(4).fala(T_P, PE - 2).pisca(false)); }();
-  pinta(Q, q, p); exclama(Q, q, V3(.45, 0, 2.2), PE + 14, "!", "#E8322E", 1.1, 30);
-}

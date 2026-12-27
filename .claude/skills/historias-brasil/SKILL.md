@@ -28,6 +28,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Cenário novo a cada 2 a 4 s; na mesma cena, um acontecimento novo a cada 1,5 s.
 - Fala perto de 2,5 a 3 palavras por segundo, com silêncios de dentro cortados a 0,13 s.
 - Um golpe tardio (aqui, o agradecimento 35 anos depois) e última frase que emenda na primeira, com `NQ` poucos quadros depois da última palavra.
+- **Final em anel** (exemplo: `historias/danca`): o fim não se nota porque o último quadro é o anterior ao quadro 0. A última fala é uma frase por acabar que a primeira completa ("Só se sabe que, de repente, no meio da rua," → "esta mulher começou a dançar"); gerar as duas numa só tomada e cortar na vírgula. A cena A começa em quadros negativos (`LO`), e `anel.sh final` copia-os para o fim do filme. `anel.sh som` dobra a cauda da mistura sobre o começo. Nada de pancada de abertura solta, piscada no quadro 0 ou título que entra no zero: tudo começa antes.
 - Escolha do tema: veja as vistas de vários vídeos sobre a mesma história. Um recorde antigo com dezenas de cópias paradas é tema gasto; vários êxitos recentes é procura viva.
 - Morte real: não a esconda. Se não couber na narração, a frase não pode mentir ("todos os **passageiros**") e a descrição conta.
 
