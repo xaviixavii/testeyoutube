@@ -13,7 +13,7 @@ inline void som(Mesa& M) {
   X.amb(norm(vento(seg(0, T_C), 1, 180, 600)), 0, T_C, -27); X.amb(norm(vento(seg(T_C, T_E), 3)), T_C, T_E, -27); X.amb(norm(vento(seg(T_E, T_G), 5, 150, 520)), T_E, T_G, -25); X.amb(estatica(seg(T_G, T_H), 4), T_G, T_H, -34); X.amb(norm(gente_(seg(T_H, T_K), 14, 2)), T_H, T_K, -33); X.amb(norm(vento(seg(T_K, T_L), 8, 140, 480)), T_K, T_L, -25); X.amb(norm(vento(seg(T_M, T_P), 9, 140, 460)), T_M, T_P, -23);
   auto pes = [&](double a, double b, double g, int sem, double B = 11) { int i = 0; for (double q = a; q < b; q += B, i++) X(passo(sem + i % 5, 150 + 30 * (i % 3)), q, g, i % 2 ? .18 : -.18); };
   // A: a pancada do zero, o chumbo, e os dois vao embora
-  X(baque(.7, 44, 1), 0, -9); X(tinido(1250, 1.0), 6, -21); X(tinido(900, 1.0), CHUMBO - 2, -19); X(baque(.5, 50, 2), CHUMBO - 3, -12); pes(DESCE - 6, T_B, -17, 1);
+  X(baque(.7, 44, 1), 0, -16); X(tinido(1250, 1.0), 6, -21); X(tinido(900, 1.0), CHUMBO - 2, -19); X(baque(.5, 50, 2), CHUMBO - 3, -12); pes(DESCE - 6, T_B, -17, 1);
   // B: pipa, susto
   pes(T_B, ACHOU - 6, -17, 3, 7.5); X(passa(1.2, .5, 400, 1600, .6, 4), PIPA - 14, -22); X(freada(.3, 2), ACHOU - 4, -20); X(espanto(.8, 3), ACHOU + 4, -17); X(baque(.8, 42, 4), ACHOU + 4, -7); X(baque(.9, 38, 5), MORTOS, -8);
   X(sino(62, 3.0), T_C + 2, -18); X(sino(57, 3.4), ANO - 2, -14); X(passa(1.4, .5, 240, 1100, .8, 4), T_C + 4, -18);
@@ -30,7 +30,7 @@ inline void som(Mesa& M) {
   X(teremim(2.4, 220, 520), LUZ_Q - 6, -20); X(teremim(2.0, 330, 760), LUZ_Q, -25, .3); X(baque(1.0, 38, 12), LUZ_Q + 4, -8); X(espanto(.9, 8), LUZ_Q + 24, -18);
   for (int q : {T_L + 14, T_L + 26}) X(baforada(.12, q), q, -20); X(baque(.6, 44, 13), CAUSA - 4, -8); X(sino(50, 3.5), CAUSA + 2, -15); X(sino(45, 4.0), T_M + 2, -14);
   // P: o anel. Passos, as mascaras tocam no rosto e a pancada cai no quadro 0. O que soa depois de NQ e dobrado sobre o comeco (anel.sh)
-  const int Z = NQ; X.amb(norm(vento(seg(T_P, Z + 9), 1, 180, 600)), T_P, Z + 9, -27); pes(T_P + 2, Z + POE - 14, -15, 2); X(tinido(1250, .9), Z + POE + 8, -17, -.2); X(tinido(1000, .9), Z + POE + 10, -18, .2); X(zunido(.7, 260, 1400, 12), Z - 20, -17);
+  const int Z = NQ; X.amb(norm(vento(seg(T_P, Z + 9), 1, 180, 600)), T_P, Z + 9, -27); pes(T_P + 2, Z + POE - 14, -15, 2); X(tinido(1250, .9), Z + POE + 8, -17, -.2); X(tinido(1000, .9), Z + POE + 10, -18, .2); X(zunido(.7, 260, 1400, 12), Z - 20, -26);
   // musica: la menor, lenta, com um semitom que incomoda
   typedef vector<const char*> Ns; auto roda_ = [&](int q0, int q1, const Ns& B, const Ns& A, double v, int perc, bool cordas = false) { int n = max(1, (q1 - q0) / 15); auto& m = M.musica(15, q0); for (int i = 0; i < n; i++) { int c = (i / 4) % int(B.size()); if (i % 2 == 0) m.toca("baixo", baixo, i, B[size_t(c)], 1.4, .9, -14 + v); m.ac("dedo", pizz, i + .5, A[size_t(c)], .35, como(.7, -18 + v, .2), .02); if (perc) m.toca("perc", bumbo, i, {}, 0, i % 2 ? .45 : .9, -15 + v); if (perc > 1) { m.toca("perc", bumbo, i + .5, {}, 0, .35, -19 + v); m.toca("perc", bumbo, i + .75, {}, 0, .3, -21 + v); } } if (cordas) for (int i = 0; i + 3 < n; i += 4) m.ac("cordas", arco, i, A[size_t((i / 4) % int(A.size()))], 3.8, como(.5, -19 + v)); return &m; };
   const Ns B0{"A2", "Bb2", "A2", "F2"}, A0{"A3 C4 E4", "Bb3 D4 F4", "A3 C4 E4", "F3 A3 C4"}; auto mel = [&](int q0, const char* t, double v = -17) { M.musica(15, q0).mel("cel", caixinha, 0, t, como(1, v), 0); };
