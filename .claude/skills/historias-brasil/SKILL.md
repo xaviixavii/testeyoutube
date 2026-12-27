@@ -64,6 +64,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 
 - Em `historias/voo375`: `aviao` (`aviao.hpp`, com caras nas janelas, rodas e volta completa), `ceu_aberto`, cabine de passageiros e do piloto, Palácio do Planalto, pista, gabinete (`lugares.hpp`), `quepe3`.
 - Em `historias/danca` (praga da dança, 1518): praça medieval com casas enxaimel e catedral (`praca`, 3 horas do dia), palco com faixa, sala de médicos, santuário, carroça que anda e sapatos em 3D (`sapato3`) em `lugares.hpp`; `dancando(...)`, que gera a dança de qualquer boneco no compasso, e multidão de 400 em `personagens.hpp`
+- Em `historias/mascaras` (máscaras de chumbo, 1966, final em anel): `morro(m, DIA|TARDE|NOITE)` com Niterói, a baía e o Pão de Açúcar ao fundo, `mascara3`, bilhete que se escreve sozinho (`tinta_mao`), `onibus` com letreiro que troca, oficina de rádios e TVs, loja, bar com relógio, delegacia e luz no céu em `lugares.hpp`; roupa `capa` e máscara no rosto que segue a cabeça (`mascarado`) em `personagens.hpp`
 
 ## Correções que já custaram uma prova
 
