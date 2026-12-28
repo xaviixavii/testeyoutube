@@ -55,6 +55,8 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Nada de fundo liso, raios e cabeças soltas: o autor achou que parecia feito por IA. Arte do canal é uma cena 3D iluminada, com objetos e letras físicas, sombras e desfoque.
 - Título do short: a pergunta, com a palavra absurda em maiúsculas. Descrição: facto e ano, desfecho, pergunta ao público, convite a inscrever-se, aviso de voz por IA, hashtags. Português do Brasil.
 - **Em cada vídeo entregue**, escrever no próprio chat o título, a descrição completa e o comentário para fixar (não só apontar para `publicar.md`).
+- **Usar sempre as skills `yt-*`** (pacote [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill), MIT), com a voz de `canal/voz.md`: `yt-viral` para escolher o tema; `yt-script` para escrever 5 ganchos, pontuar e ficar com o melhor antes de gravar a voz; `yt-package` para 10 títulos; `yt-seo` para a descrição, tags e pesquisas; `yt-comment` para o comentário a fixar.
+- `hookscore.py` só reconhece palavras inglesas: pontuar a tradução inglesa do gancho e tratar a nota como indício. `title.py` serve em português para tamanho, maiúsculas, números e repetição; as palavras vagas ele só conhece em inglês.
 
 ## Biblioteca
 

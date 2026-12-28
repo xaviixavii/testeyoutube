@@ -1,22 +1,30 @@
 # Publicar: as máscaras de chumbo
 
-**Título:** Eles subiram o morro com MÁSCARAS DE CHUMBO... e nunca mais desceram 😨
+Feito com `yt-package`, `yt-seo` e `yt-comment`.
+
+**Título (60 caracteres):** Subiram o morro com máscaras de CHUMBO e não desceram (1966)
 
 Alternativas:
-- O bilhete dizia: "AGUARDAR SINAL"... e os dois foram achados mortos 💀
-- O caso brasileiro que NINGUÉM explica há 60 anos (Niterói, 1966)
+- O bilhete dos 2 mortos de Niterói dizia: AGUARDAR SINAL
+- Niterói, 1966: quem mandou eles usarem máscaras de CHUMBO?
 
 **Descrição:**
 
-Em agosto de 1966, dois técnicos em eletrônica, Manoel Pereira da Cruz e Miguel José Viana, foram encontrados mortos no Morro do Vintém, em Niterói (RJ). Estavam de terno e capa de chuva, com máscaras de chumbo feitas à mão e um bilhete com horários e a frase "aguardar sinal". A causa da morte nunca foi determinada.
+Caso das máscaras de chumbo: em 1966, dois homens foram achados mortos no Morro do Vintém, em Niterói (RJ), com máscaras feitas à mão.
+Ao lado deles, um bilhete com horários e uma ordem: aguardar sinal.
 
-Experimento, ritual, contato com extraterrestres? São só teorias: nenhuma foi provada. A luz laranja é o relato de uma testemunha, e alguns detalhes mudam conforme a fonte.
+Manoel Pereira da Cruz e Miguel José Viana eram técnicos em eletrônica. Disseram à família que iam a São Paulo e desceram em Niterói. Não havia sinais de violência, e a causa da morte nunca foi determinada.
 
-O que você acha que aconteceu naquela tarde? Conta aqui nos comentários 👇
+Experimento, ritual, extraterrestres? São só teorias: nenhuma foi provada. A luz laranja é o relato de uma testemunha, e alguns detalhes mudam conforme a fonte.
+
 Inscreva-se: histórias reais que parecem mentira.
 
-Narração feita com voz por IA. Animação ilustrativa: rostos e cenários são liberdade visual.
+Narração com voz por IA. Animação ilustrativa: rostos e cenários são liberdade visual.
 
-#shorts #historiareal #misterio #terror #brasil
+#shorts #historiareal #misterio
 
-**Comentário para fixar:** Sinal de QUEM? 👽 Qual é a sua teoria?
+**Comentário para fixar:** De quem era o SINAL que eles esperavam? 👽 1) Experimento 2) Ritual 3) Extraterrestres. Responde com o número 👇
+
+**Tags:** máscaras de chumbo, caso das máscaras de chumbo, mascaras de chumbo, morro do vintém, niterói 1966, mistério brasileiro, caso real, lead masks case
+
+**Pesquisas que deve ganhar:** "caso das máscaras de chumbo", "máscaras de chumbo niterói", "morro do vintém 1966".
