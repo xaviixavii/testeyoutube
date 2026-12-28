@@ -69,10 +69,13 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Em `historias/danca` (praga da dança, 1518): praça medieval com casas enxaimel e catedral (`praca`, 3 horas do dia), palco com faixa, sala de médicos, santuário, carroça que anda e sapatos em 3D (`sapato3`) em `lugares.hpp`; `dancando(...)`, que gera a dança de qualquer boneco no compasso, e multidão de 400 em `personagens.hpp`
 - Em `historias/mascaras` (máscaras de chumbo, 1966, final em anel): `morro(m, DIA|TARDE|NOITE)` com Niterói, a baía e o Pão de Açúcar ao fundo, `mascara3`, bilhete que se escreve sozinho (`tinta_mao`), `onibus` com letreiro que troca, oficina de rádios e TVs, loja, bar com relógio, delegacia e luz no céu em `lugares.hpp`; roupa `capa` e máscara no rosto que segue a cabeça (`mascarado`) em `personagens.hpp`
 - Em `historias/cesio` (césio-137, 1987, final em anel): `po` e `capsula` que brilham, sala dia/noite com janela, velas que se apagam, clínica em ruínas com `maquina`, ferro-velho com `sucata` e `carrinho`, `lugar_J` (ônibus por dentro), estádio, casa demolida com escavadeira e cidade ao amanhecer em `lugares.hpp`; `tua_mao` (a mão de quem vê, para abrir na 2.ª pessoa), `detector`, `saco2`, `enjoo` em `personagens.hpp`; contador Geiger em `som.hpp`
+- Em `historias/corposeco` (lenda do Corpo-Seco, final em anel): `seca` (árvore morta com raízes), `cemiterio` com `cova` aberta ou tapada (dia, tarde, noite), céu com portão, inferno com `fogo`, caminhão dos bombeiros, `caverna`, serra com placa em `lugares.hpp`; o monstro de casca `seco` (olhos e boca de 0 a 1), `abraco` (dois braços que fecham sobre a lente), `tua_mao` que seca, `torroes` em `personagens.hpp`. Lenda conta-se com "diz a lenda", "contam", "dizem", e a descrição diz que é folclore
 
 ## Correções que já custaram uma prova
 
 - Música: use uma só `M.musica(15, 0)` e some a batida de início. Cada chamada guarda faixas do filme inteiro; 35 chamadas esgotaram a memória.
+- Duas vozes Chatterbox em paralelo não cabem em 15 GB: uma só, com 4 núcleos, e nenhuma prova ao mesmo tempo.
+- `poeira` nasce com bolas de até 0,9 m: tapa o ator. Use `Po().r({.08, .30})` e desenhe-a antes dele.
 - `.pisca(false)` no ator do quadro 0: ele piscava logo na capa do vídeo.
 - Mundo de cabeça para baixo: a rotação da câmera é o 5.º valor da `Chave`, em graus. O boneco só roda junto com `.tombo(1e6)` **e** `.box({-5, 5, -5, 5})`; sem a caixa, as cabeças são cortadas. Câmera abaixo do chão: `.chao = -999`.
 - `E(fora, frente, cima)` com três números: `fora` positivo é para fora nos dois braços. Negativo cruza o braço no peito.

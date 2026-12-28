@@ -1,6 +1,6 @@
 # Fontes: o Corpo-Seco
 
-**É uma lenda.** Nada aqui está provado, e a narração diz sempre "diz a lenda", "contam", "dizem". Só se afirma como facto que a serra existe. As páginas foram lidas por extratos de pesquisa (a rede da sessão bloqueia os sites).
+**É uma lenda.** Nada aqui está provado, e a narração diz sempre "diz a lenda", "contam", "dizem". Só se afirma como fato que a serra existe. As páginas foram lidas por extratos de pesquisa (a rede da sessão bloqueia os sites).
 
 | O que a narração conta | Fontes |
 |---|---|
@@ -10,6 +10,6 @@
 | De dia fica agarrado a um tronco e abraça quem chega perto | [Portal São Francisco](https://www.portalsaofrancisco.com.br/folclore/corpo-seco), [Sua Pesquisa](https://m.suapesquisa.com/folclorebrasileiro/corpo_seco.htm) |
 | "Quem bate na mãe fica com a mão seca" | [Revista Pepper](https://www.revistapepper.com.br/conheca-a-lenda-do-corpo-seco-famosa-no-interior-do-parana/) |
 
-**Inventado para o vídeo:** as palavras exatas da praga, o número de enterros mostrado, o porteiro do céu, o diabo, o aspeto das pessoas e a placa verde na estrada.
+**Inventado para o vídeo:** as palavras exatas da praga, o número de enterros mostrado, o porteiro do céu, o diabo, o aspecto das pessoas e a placa verde na estrada.
 
-**Versões diferentes:** noutra versão de Ituiutaba o corpo é de uma mulher; a lenda também é contada em Taubaté, Indaiatuba, Paraná e outros lugares, e a origem é incerta. Blogs dizem que a serra é património tombado: não confirmado, por isso ficou de fora.
+**Versões diferentes:** noutra versão de Ituiutaba o corpo é de uma mulher; a lenda também é contada em Taubaté, Indaiatuba, Paraná e outros lugares, e a origem é incerta. Blogs dizem que a serra é patrimônio tombado: não confirmado, por isso ficou de fora.
