@@ -12,7 +12,7 @@ inline void pintas(Canvas& c, const EmCena& e, double k, int sem) { if (k <= 0) 
 /// a tua mao, que entra por baixo. t = 0 fora do quadro, 1 quase a tocar
 inline double avanca(double q) { double a = suav((q - (LO + 24)) / 46.) * .70 + limita((q + 8) / double(PARA + 8), 0., 1.) * .30; return a * (1 - suav((q - PARA) / 6.)); }
 inline void tua_mao(Quadro& Q, double q) {
-  double t = avanca(q); if (t <= .01) return; double tr = 5 * std::sin(q * .9) * suav((q - 10) / 40.); V2 P{590 + 260 * (1 - t) + tr, 1235 + 820 * (1 - t) + 9 * std::sin(q * .21)};
+  double t = avanca(q); if (t <= .01) return; double tr = 5 * std::sin(q * .9) * suav((q - 10) / 40.); V2 P{590 + 260 * (1 - t) + tr, 1330 + 725 * (1 - t) + 9 * std::sin(q * .21)};
   Q.pinta([&](Canvas& c) { c.save(); c.translate(P.x, P.y); c.rotate(-16 + 12 * (1 - t)); double W = 13;
     cheio(c, cur({{-86, 150}, {-104, 330}, {-128, 900}, {150, 900}, {118, 330}, {92, 150}}, true), F(gl({-120, 0}, {130, 0}, {"#FFFFFF", "#EEF0FA", "#B4B8D8"}, {0, .5, 1})), W);
     cheio(c, pol({{-150, 520}, {150, 500}, {190, 1100}, {-190, 1100}}), F(gl({-150, 0}, {160, 0}, {"#F2A24A", "#E0762E", "#A84A1C"})), W);
@@ -21,7 +21,7 @@ inline void tua_mao(Quadro& Q, double q) {
 }
 inline void cena_A(Quadro& Q, int q) {
   static const Ator m("maria", V3(-.10, .74, 0), {{LO, G().E(-.34, .40).D(.34, .40).fr(4)}, {LO + 26, G().D(.44, -.02).E(-.40, .62).cab(4).ramp(7)}, {LO + 44, G().D(.16, .22).E(-.16, .22).cab(-3).ramp(7)}, {-14, G().E(-.42, .34).D(.42, .34).fr(9).cab(0).ramp(9)}, {BRILHA - 6, G().E(-.52, .14).D(.52, .14).cab(5)}, {PARA - 7, G().E(-.62, -.12).D(.62, -.12).fr(8).cab(0).ramp(4)}, {PARA + 6, G().E(-.56, -.02).D(.56, -.02).fr(3)}},
-      {{LO, "calmo"}, {LO + 24, "fala"}, {-14, Cara("medo").g(.3, .8)}, {BRILHA - 6, Cara("susto").g(.3, .8)}, {PARA - 7, Cara("grita")}}, LO, T_B + 9, gente(7).fala(LO + 8, PARA + 34).mE([](double q) { return q > PARA - 8 ? 1. : .4; }).mD([](double q) { return q > PARA - 8 ? 1. : .4; }));
+      {{LO, "fala"}, {-14, Cara("medo").g(.3, .8)}, {BRILHA - 6, Cara("susto").g(.3, .8)}, {PARA - 7, Cara("grita")}}, LO, T_B + 9, gente(7).pisca(false).fala(LO + 8, PARA + 34).mE([](double q) { return q > PARA - 8 ? 1. : .4; }).mD([](double q) { return q > PARA - 8 ? 1. : .4; }));
   pinta(Q, q, m); aura(Q, q, {0, -.18, 1.0}, 520 + 80 * std::sin(q * .11)); tua_mao(Q, q);
   titulo(Q, q, -14, BRILHA - 2, "BRILHA", V2{540, 280}, 210, "#6AD0FF"); titulo(Q, q, PARA - 5, T_B - 2, "NÃO ENCOSTA!", V2{540, 300}, 165, "#FF4A3E");
 }
@@ -39,7 +39,7 @@ inline void cena_C(Quadro& Q, int q) {
 inline void cena_D(Quadro& Q, int q) {
   static const Ator a("catador1", Caminho{{T_D - 9, {-1.9, -.4, 0}}, {T_D + 34, {-.95, .70, 0}}}, {{T_D - 9, G().E(-.42, .85).D(.42, .85)}, {T_D + 36, G().D(.62, -.35).ramp(6)}, {T_D + 62, G().E(-.55, .10).D(.55, .05).cab(6)}}, {{T_D - 9, "duvida"}, {T_D + 34, "uau"}, {T_D + 62, "feliz"}}, T_D - 9, T_E + 9, gente(2).olhar({{T_D - 9, V3(.4, 1.6, 1.8)}, {T_D + 60, nullptr}}));
   static const Ator b("catador2", Caminho{{T_D - 9, {2.6, -.2, 0}}, {T_D + 46, {1.55, .55, 0}}}, {{T_D - 9, G().E(-.42, .85).D(.42, .85)}, {T_D + 48, G().E(-.20, .02).D(.42, .7).cab(-6)}, {T_D + 74, G().E(-.5, .2).D(.5, .2).cab(4)}}, {{T_D - 9, "neutro"}, {T_D + 46, "duvida"}, {T_D + 74, "esperto"}}, T_D - 9, T_E + 9, gente(6).olhar({{T_D - 9, V3(.4, 1.6, 1.8)}, {T_D + 74, nullptr}}));
-  pinta(Q, q, a, b); titulo(Q, q, T_D + 50, T_E - 3, "ABANDONADO", V2{540, 290}, 170);
+  pinta(Q, q, a, b); titulo(Q, q, T_D + 62, T_E - 3, "ABANDONADO", V2{540, 290}, 170);
 }
 // ------------------------------------------------------------------ E: vendem ao ferro-velho
 inline void cena_E(Quadro& Q, int q) {
@@ -59,7 +59,7 @@ inline void cena_G(Quadro& Q, int q) {
   static const Ator d("dono", V3(.0, .48, 0), {{T_G - 9, G().E(-.20, .30).D(.20, .30).fr(6)}, {T_G + 8, G().D(.76, .16).E(-.22, .35).cab(5).ramp(6)}, {T_G + 30, G().E(-.76, .16).D(.26, .35).cab(-5).ramp(6)}, {T_G + 50, G().E(-.5, -.15).D(.5, -.15).cab(0)}}, {{T_G - 9, "sorri"}, {T_G + 8, "feliz"}}, T_G - 9, T_H + 9, gente(3).frente([](Canvas& c, const EmCena& e) { if (e.q < T_G + 18) punhado(c, e.D, 1, 2); if (e.q < T_G + 40) punhado(c, e.E, 1, 4); }));
   static const Ator a("amigo", V3(1.12, .62, 0), {{T_G - 9, G().E(-.34, .5).D(.34, .5).r(-20)}, {T_G + 6, G().E(-.44, .18).ramp(6)}, {T_G + 24, G().E(-.18, .06).D(.18, .10).fr(6)}, {T_G + 48, G().E(-.40, -.10)}}, {{T_G - 9, "duvida"}, {T_G + 18, "uau"}, {T_G + 44, "feliz"}}, T_G - 9, T_H + 9, gente(5).frente([](Canvas& c, const EmCena& e) { if (e.q >= T_G + 18) punhado(c, e.E, 1.1, 2); }));
   static const Ator b("prima", V3(-1.12, .62, 0), {{T_G - 9, G().E(-.34, .5).D(.34, .5).r(20)}, {T_G + 28, G().D(.44, .18).ramp(6)}, {T_G + 46, G().D(.40, -.12).E(-.40, .1)}}, {{T_G - 9, "sorri"}, {T_G + 38, "uau"}}, T_G - 9, T_H + 9, gente(8).frente([](Canvas& c, const EmCena& e) { if (e.q >= T_G + 40) punhado(c, e.D, 1.1, 4); }));
-  pinta(Q, q, a, b, d); aura(Q, q, {0, -.35, 1.0}, 300); titulo(Q, q, T_G + 10, T_H - 3, "DE PRESENTE!", V2{540, 290}, 170);
+  pinta(Q, q, a, b, d); aura(Q, q, {0, -.35, 1.0}, 300); titulo(Q, q, T_G + 22, T_H - 3, "DE PRESENTE!", V2{540, 290}, 170);
 }
 // ------------------------------------------------------------------ H: todos doentes
 inline void enjoo(Canvas& c, double q, double f) { for (double s : {-1., 1.}) c.drawPath(el(s * .27, .17, .10, .065), F("#8AC85A", .55)); for (int i = 0; i < 3; i++) { double t = std::fmod(q * .035 + f + i / 3., 1.); c.drawPath(cur({{.10 + .16 * i, -.58 - t * .30}, {.16 + .16 * i, -.66 - t * .30}, {.10 + .16 * i, -.74 - t * .30}, {.16 + .16 * i, -.82 - t * .30}}), S(.030, "#7AC04A", .85 * std::sin(PI * t))); } }
@@ -79,7 +79,7 @@ inline void cena_J(Quadro& Q, int q) {
   auto fig = [](const char* n, V3 p, int sem, const char* c, double r) { return Ator(n, p, {{T_J - 9, G().E(-.30, .55).D(.30, .55).r(r).cab(sem % 2 ? 4 : -4)}, {T_J + 50 + sem * 3, G().cab(sem % 2 ? -4 : 5)}}, {{T_J - 9, c}}, T_J - 9, T_K + 9, gente(sem).U(.60).apaga(.18)); };
   static const Ator f1 = fig("velho", {-1.02, 1.45, 0}, 4, "calmo", 10), f2 = fig("amigo", {1.02, 1.50, 0}, 5, "cansado", -10), f3 = fig("prima", {-.98, 2.75, 0}, 8, "sorri", 0), f4 = fig("catador2", {1.0, 2.75, 0}, 6, "neutro", 0), f5 = fig("moca", {.02, 3.4, 0}, 9, "neutro", 0);
   static const Ator m("maria", V3(.0, .10, 0), {{T_J - 9, G().E(-.17, .30).D(.17, .30).fr(3)}, {T_J + 26, G().cab(-5)}, {T_J + 44, G().cab(5)}, {VIG - 10, G().cab(0).fr(6).E(-.19, .24).D(.19, .24)}}, {{T_J - 9, "foco"}, {T_J + 24, Cara("medo").g(-.9, 0)}, {T_J + 44, Cara("medo").g(.9, 0)}, {VIG - 10, "foco"}}, T_J - 9, T_K + 9, gente(7).treme(.004).frente(saco2));
-  pinta(Q, q, f5, f3, f4, f1, f2, m); aura(Q, q, {0, -.15, 1.0}, 210); titulo(Q, q, T_J + 22, VIG - 6, "DE ÔNIBUS!", V2{540, 290}, 190);
+  pinta(Q, q, f5, f3, f4, f1, f2, m); aura(Q, q, {0, -.15, 1.0}, 210); titulo(Q, q, T_J + 46, VIG + 22, "DE ÔNIBUS!", V2{540, 290}, 190);
 }
 // ------------------------------------------------------------------ K: o fisico
 inline void detector(Canvas& c, const EmCena& e) { V2 a = e.E, b = e.D; double k = suav((e.q - DISPARA) / 5.), tr = k * .012 * std::sin(e.q * 2.9); V2 p = a + V2{-.02 + tr, .06}; c.drawPath(cur({p + V2{.18, .02}, (p + b) * .5 + V2{0, .26}, b}), S(.034, "#2A2630")); cheio(c, ret(p.x - .25, p.y - .20, p.x + .25, p.y + .18, .05), F(gl({p.x - .2, 0}, {p.x + .2, 0}, {"#FFD86A", "#F2B83A", "#B87A1E"})), .028); cheio(c, ret(p.x - .19, p.y - .15, p.x + .19, p.y + .06, .03), F("#FFF8E4"), .018); double g = rad(agulha(e.q)); c.drawPath(cur({{p.x + .06, p.y - .10}, {p.x + .12, p.y - .07}, {p.x + .16, p.y - .01}}), S(.034, "#E8322E")); c.drawLine(p.x, p.y + .05, p.x + .17 * std::sin(g), p.y + .05 - .17 * std::cos(g), S(.022, "#2A2028")); if (k > .5) cheio(c, el(p.x + .16, p.y + .12, .036, .036), F(int(e.q / 3) % 2 ? "#FF3A2A" : "#7A1E1E"), .014); cheio(c, ret(b.x - .06, b.y - .20, b.x + .06, b.y + .12, .05), F(gl({b.x - .06, 0}, {b.x + .06, 0}, {"#E8EEF6", "#A8B2C4", "#6E788E"})), .024); }
@@ -88,7 +88,7 @@ inline void cena_K(Quadro& Q, int q) {
   static const Ator m("maria", V3(1.45, 1.35, 0), {{T_K - 9, G().E(-.16, .30).D(.16, .30).r(-15)}, {DISPARA + 4, G().E(-.20, -.02).D(.20, .02).fr(-3)}}, {{T_K - 9, "triste"}, {DISPARA + 2, "medo"}}, T_K - 9, T_L + 9, gente(7));
   pinta(Q, q, m, f); exclama(Q, q, {-.45, .25, 2.05}, DISPARA, "!", "#E8322E", 1.2, 28); titulo(Q, q, DEFEITO - 4, T_L - 2, "DEFEITO?", V2{540, 290}, 200);
 }
-inline void cena_L(Quadro& Q, int q) { titulo(Q, q, T_L + 8, T_M - 2, "CÉSIO-137", V2{540, 300}, 205, "#6AD0FF"); titulo(Q, q, RAD - 2, T_M - 2, "RADIOATIVO", V2{540, 480}, 170, "#FF4A3E"); if (q >= RAD - 2) Q.estrela(540, 1560, 0, "#FFD23E"); }
+inline void cena_L(Quadro& Q, int q) { titulo(Q, q, RAD - 21, T_M - 2, "CÉSIO-137", V2{540, 300}, 205, "#6AD0FF"); titulo(Q, q, RAD - 2, T_M - 2, "RADIOATIVO", V2{540, 480}, 170, "#FF4A3E"); if (q >= RAD - 2) Q.estrela(540, 1560, 0, "#FFD23E"); }
 // ------------------------------------------------------------------ M: o estadio
 inline void branco2(Canvas& c, const EmCena& e) { V2 b = e.D; cheio(c, ret(b.x - .05, b.y - .24, b.x + .05, b.y + .10, .05), F("#F2B83A"), .024); }
 inline void cena_M(Quadro& Q, int q) {
@@ -100,6 +100,6 @@ inline void cena_M(Quadro& Q, int q) {
 inline void cena_N(Quadro& Q, int q) { for (int i = 0; i < 7; i++) poeira(Q, q, V3(-2.2 + i * .75, 2.5 + .3 * (i % 2), .15), 1.5, CAI + 12 + i * 2, i + 3, Po().cor({"#B08A6A", "#D8B890", "#F4E4CC"})); titulo(Q, q, CAI, T_O - 3, "DEMOLIDAS", V2{540, 290}, 185); }
 // ------------------------------------------------------------------ O: a cidade que ela salvou
 inline void cena_O(Quadro& Q, int q) {
-  static const Ator m("maria", V3(-.10, .55, 0), {{T_O - 9, G().E(-.40, .85).D(.40, .85).r(180)}, {AVISO - 10, G().r(12).ramp(16)}, {AVISO + 14, G().D(.14, .20).cab(4).ramp(9)}}, {{T_O - 9, "calmo"}, {AVISO + 10, "calmo"}}, T_O - 9, T_P + 9, gente(7));
+  static const Ator m("maria", V3(-.10, .55, 0), {{T_O - 9, G().E(-.40, .85).D(.40, .85).r(180)}, {AVISO - 10, G().r(12).ramp(16)}, {AVISO + 14, G().D(.14, .20).cab(4).ramp(9)}}, {{T_O - 9, "neutro"}, {AVISO + 10, Cara("neutro").b("sorriso")}}, T_O - 9, T_P + 9, gente(7));
   pinta(Q, q, m); titulo(Q, q, T_O + 4, AVISO - 2, "MARIA GABRIELA", V2{540, 290}, 135, "#FFFFFF"); titulo(Q, q, T_O + 10, AVISO - 2, "37 ANOS", V2{540, 430}, 120, "#FFD23E"); titulo(Q, q, AVISO + 6, T_P - 3, "ELA AVISOU", V2{540, 310}, 180);
 }
