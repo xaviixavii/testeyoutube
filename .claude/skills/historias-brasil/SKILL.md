@@ -12,7 +12,7 @@ O motor é a skill `rickclips-style-cpp` (pasta ao lado, licença em `LICENSE`: 
 Duração pedida pelo dono do canal: **45 a 60 segundos** (cerca de 145 a 155 palavras com o Cadu). A história pode ser de fora do Brasil; nesse caso, avisar.
 
 1. História: fonte dupla para cada facto, guardada em `fontes.md`. O que não confirmar, corte.
-2. Roteiro até 90 palavras: absurdo na primeira frase, lugar e ano, problema a crescer, "só que", surpresa no fim.
+2. Roteiro até 90 palavras: absurdo na primeira frase, de preferência com "você" dentro da história, segunda surpresa aos 5-10 s, problema a crescer, "só que", surpresa no fim.
 3. Voz: a pessoa grava. Sem gravação, `voz_chatterbox.py` (grátis, voz real do Cadu com emoção; instruções no topo). O `voz_neural.py` (Piper, Kokoro) serve só para rascunho: soou robótico, mesmo com o tom ajustado à mão. Não use o espeak. Exemplo de tempos em `historias/cacareco/falas.tsv`; faixa pronta em `historias/cacareco/som/voz-cadu.m4a` (serve no comando `voz`).
 4. `historia.sh voz` dá o quadro de cada palavra e o `NQ`. Câmera, expressão e efeito marcam-se por esses quadros. Voz nova muda os tempos: refaça as marcas.
 5. `prova` com 3 a 6 quadros por cena, incluindo o quadro de cada troca. Um agente crítico, no máximo duas rodadas.
@@ -23,7 +23,7 @@ Duração pedida pelo dono do canal: **45 a 60 segundos** (cerca de 145 a 155 pa
 Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos números do próprio canal. São pistas, não garantias. Exemplo completo: `historias/voo375`.
 
 - Quadro 0: um objeto absurdo e uma cara, já em movimento. Nada de paisagem nem de logótipo.
-- A coisa impossível acontece antes de 1,5 s. Lugar e ano só depois do gancho.
+- A coisa impossível acontece antes de 1,5 s. Lugar e ano nunca numa frase ou letreiro só deles antes dos 12 s: foi aí que o público mais saiu (ver `canal/estatisticas.md`, ler antes de cada roteiro).
 - Segunda frase curta que abre uma pergunta ("E foi de propósito."), respondida só perto do fim.
 - Cenário novo a cada 2 a 4 s; na mesma cena, um acontecimento novo a cada 1,5 s.
 - Fala perto de 2,5 a 3 palavras por segundo, com silêncios de dentro cortados a 0,13 s.

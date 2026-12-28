@@ -4,7 +4,7 @@ As skills `yt-*` pedem `~/.claude/youtube/voice.md`. Neste repositório vale est
 
 - **Com quem fala:** quem passa Shorts no celular, no Brasil, e gosta de história real que parece mentira. Não conhece o caso.
 - **Como fala:** português do Brasil, frases curtas, uma ideia por frase, tom de quem conta um segredo. Uma pergunta em voz alta a meio ("Sinal de quem?").
-- **Diz:** "ninguém", "nunca", "até hoje", ano e lugar logo depois do gancho.
+- **Diz:** "você" (quem vê está dentro da história), "ninguém", "nunca", "até hoje", ano e lugar dentro de uma frase de ação, nunca sozinhos no começo.
 - **Não diz:** "olá pessoal", "neste vídeo", "inscreva-se" na narração, adjetivos vazios ("incrível", "chocante").
 - **Não afirma:** teoria como facto, número sem fonte, relato de uma só testemunha sem dizer que é relato. Sem sangue nem pormenor de método.
 - **Formato:** vertical, 45 a 60 s, sem apresentação, sem pessoa em câmera, final em loop.
