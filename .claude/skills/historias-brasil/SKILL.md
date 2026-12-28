@@ -54,6 +54,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - `canal/retrato.sh` faz a foto (`canal/retrato.cpp`, 1600 x 1600, corte redondo). `canal/banner.sh` faz o banner (`canal/banner.cpp`, 2560 x 1440, JPG até 6 MB; o essencial nos 1546 x 423 do centro).
 - Nada de fundo liso, raios e cabeças soltas: o autor achou que parecia feito por IA. Arte do canal é uma cena 3D iluminada, com objetos e letras físicas, sombras e desfoque.
 - Título do short: a pergunta, com a palavra absurda em maiúsculas. Descrição: facto e ano, desfecho, pergunta ao público, convite a inscrever-se, aviso de voz por IA, hashtags. Português do Brasil.
+- **Em cada vídeo entregue**, escrever no próprio chat o título, a descrição completa e o comentário para fixar (não só apontar para `publicar.md`).
 
 ## Biblioteca
 
