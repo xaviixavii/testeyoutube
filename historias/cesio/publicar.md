@@ -17,7 +17,7 @@ O pó estava num aparelho de radioterapia deixado num prédio abandonado. Quatro
 
 Se encontrar um objeto com o símbolo de radiação ou um material desconhecido que brilha: não toque, afaste-se e ligue 193 (Bombeiros).
 
-Um funcionário do ferro-velho foi com ela no caminho; o vídeo resume. Que o aviso dela salvou a cidade é uma avaliação, não um facto medido.
+Um funcionário do ferro-velho foi com ela no caminho; o vídeo resume. Que o aviso dela salvou a cidade é uma avaliação, não um fato medido.
 
 Inscreva-se: histórias reais que parecem mentira.
 
@@ -25,7 +25,7 @@ Narração com voz por IA. Animação ilustrativa: rostos e cenários são liber
 
 #shorts #historiareal #cesio137
 
-**Comentário para fixar:** Maria Gabriela tinha 37 anos e foi a única que desconfiou. 💙 Você já conhecia o nome dela? Responde SIM ou NÃO, e diz de que cidade você é 👇
+**Comentário para fixar:** Maria Gabriela tinha 37 anos e foi a primeira a desconfiar. 💙 Você já conhecia o nome dela? Responde SIM ou NÃO, e diz de que cidade você é 👇
 
 **Tags:** césio 137, césio-137, acidente césio 137, goiânia 1987, maria gabriela ferreira, césio 137 goiânia, acidente radiológico, história real, goiania accident
 
