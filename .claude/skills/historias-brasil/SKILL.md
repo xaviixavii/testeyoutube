@@ -69,6 +69,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Em `historias/danca` (praga da dança, 1518): praça medieval com casas enxaimel e catedral (`praca`, 3 horas do dia), palco com faixa, sala de médicos, santuário, carroça que anda e sapatos em 3D (`sapato3`) em `lugares.hpp`; `dancando(...)`, que gera a dança de qualquer boneco no compasso, e multidão de 400 em `personagens.hpp`
 - Em `historias/mascaras` (máscaras de chumbo, 1966, final em anel): `morro(m, DIA|TARDE|NOITE)` com Niterói, a baía e o Pão de Açúcar ao fundo, `mascara3`, bilhete que se escreve sozinho (`tinta_mao`), `onibus` com letreiro que troca, oficina de rádios e TVs, loja, bar com relógio, delegacia e luz no céu em `lugares.hpp`; roupa `capa` e máscara no rosto que segue a cabeça (`mascarado`) em `personagens.hpp`
 - Em `historias/cesio` (césio-137, 1987, final em anel): `po` e `capsula` que brilham, sala dia/noite com janela, velas que se apagam, clínica em ruínas com `maquina`, ferro-velho com `sucata` e `carrinho`, `lugar_J` (ônibus por dentro), estádio, casa demolida com escavadeira e cidade ao amanhecer em `lugares.hpp`; `tua_mao` (a mão de quem vê, para abrir na 2.ª pessoa), `detector`, `saco2`, `enjoo` em `personagens.hpp`; contador Geiger em `som.hpp`
+- Em `historias/corposeco-longo`: vila colonial, trilha na mata, placas de cidades, jabuticabeira, rio com placa, deserto, sala de aula com quadro, fogueira, gruta, chuva e jornal em `base.hpp`; Unhudo, Pedro com o balaio e vara de marmelo
 - Em `historias/corposeco` (lenda do Corpo-Seco, final em anel): `seca` (árvore morta com raízes), `cemiterio` com `cova` aberta ou tapada (dia, tarde, noite), céu com portão, inferno com `fogo`, caminhão dos bombeiros, `caverna`, serra com placa em `lugares.hpp`; o monstro de casca `seco` (olhos e boca de 0 a 1), `abraco` (dois braços que fecham sobre a lente), `tua_mao` que seca, `torroes` em `personagens.hpp`. Lenda conta-se com "diz a lenda", "contam", "dizem", e a descrição diz que é folclore
 - Em `historias/pisadeira` (lenda da Pisadeira, final em anel): casa em corte com telhado e buraco (`quarto`, `telhado`), rua colonial mineira de dia (`casarao`, `igreja`), cozinha com fogão a lenha (`cozinha`), laboratório do sono, cabana de troncos e quarto japonês em `lugares.hpp`; `dorme(...)` (pessoa deitada de lado para a lente, com colcha que afunda), `cara_velha`, `unhas`, `cabelo_bravo` e `pezao` em `personagens.hpp`; passos em telha (`telha_`) e respiração (`sopro_`) em `som.hpp`
 
@@ -90,6 +91,19 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Plateia à frente da lente: só nos lados (|x| > 1,6). `turma` retira quem tapa; atores soltos, não.
 - Objeto espalhado numa mesa: some a meia largura do objeto antes de escolher o intervalo.
 - Placa que a narração cita tem de estar inteira e em foco (`fo`) nesse quadro.
+
+## Vídeo comprido, na horizontal (4 a 8 minutos)
+
+Só quando o dono do canal pedir um vídeo longo; o normal são shorts. Exemplo completo: `historias/corposeco-longo`.
+
+- `motor_horizontal.sh DEST` copia o motor para DEST em 1920 x 1080. Depois usa-se `DEST/historia.sh` como o normal. Título ao centro em `V2{960, 160}`.
+- `CENARIO=.667 SALTA=1 DEST/historia.sh final PASTA` faz o cenário a 2/3 e um quadro sim, outro não: cerca de 2 s por quadro em vez de 6, quase sem diferença à vista.
+- `gera_tempos.py` escreve `tempos.hpp` com `I(fala)`, `w(fala, palavra)` e `f(fala)`. Sem voz, estima os tempos: dá para fazer e provar todas as cenas antes de a voz existir.
+- `cena(a, b, tons, sol, camera, mundo, desenho, extra)` em `base.hpp` cria a cena e a troca num só lugar. A câmera vai de 0 a 1, por isso a voz nova não obriga a refazer nada.
+- Provas em paralelo: uma pasta por processo, senão apagam os quadros umas das outras.
+- Texto por volta de 900 palavras, 1 cena a cada 4 a 5 s, e no fim 9 s sem fala para o ecrã final do YouTube.
+- Título com câmera: aponte para z perto de 1,3 a 1,6, para o chapéu não ficar debaixo das letras.
+- `capa/` faz a miniatura com um quadro do próprio filme.
 
 ## Trocar só a voz
 
