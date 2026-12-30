@@ -30,7 +30,7 @@ inline void som(Mesa& M) {
   coracao(T_D + 2, T_E - 4, 17, 11, -11); X(sopro_(1.0, 9, 300, 1500), T_D + 26, -21); X(sopro_(.8, 10, 300, 1500), VOZ + 6, -20); X(gemido(.9, 150, 1.1, 6), VOZ + 14, -26);
   X(baque(1.1, 36, 9), T_E + 11, -7); X(sino(43, 3.5), T_E + 11, -14); X(gemido(1.2, 80, 1.25, 7), T_E + 14, -21);
   // F: a rua
-  pes(T_F, T_G, -20, 2); X(sino(57, 3.2), T_F + 6, -18, -.3); X(tinido(1400, .8), ESCOLHE - 4, -19); X(baque(.8, 44, 10), ESCOLHE - 4, -11); X(espanto(.5, 8), ESCOLHE + 6, -21);
+  pes(T_F, T_G, -20, 2); X(sino(57, 3.2), T_F + 6, -18, -.3); X(range_(.25, 80, 5), T_F + 126, -21, .3); X(range_(.25, 95, 6), T_F + 134, -21, .3); X(tinido(1400, .8), ESCOLHE - 4, -19); X(baque(.8, 44, 10), ESCOLHE - 4, -11); X(espanto(.5, 8), ESCOLHE + 6, -21);
   // G e H: a cozinha
   for (int q = T_G + 4, i = 0; q < CHEIA - 10; q += 10, i++) X(tinido(1900 + 140 * (i % 3), .25), q, -23, i % 2 ? .2 : -.2); X(baque(.6, 60, 11), CHEIA - 5, -11); X(range_(.5, 24, 6), CHEIA + 6, -22); X(madeira(300, .15, 6), T_H + 17, -16); X(tinido(1500, .6), T_H + 24, -23);
   // I: o aparelho
