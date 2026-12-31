@@ -36,7 +36,7 @@ inline void som(Mesa& M) {
   passo_(I(4) + 6, I(5) - 8, -17, 9); coracao(I(4) + 4, CH, 20, 15, -15); X(tinido(900, .6), I(5) + 12, -27, -.3); for (int i = 0; i < 4; i++) X(choro_(i % 2 ? .75 : 1.05, 470 - 26 * i, i), CH + 6 + i * 27, i ? -21 - i : -19, -.15); X(sino(50, 3.0), CH, -20);
   X(baque(.9, 40, 8), w(6, 2) - 2, -10); X(gemido(.9, 90, 1.25, 6), w(6, 2), -22); X(zunido(.4, 300, 1500, 7), GE - 9, -18); X(tinido(1700, 1.0), GE, -20);
   // I e J: o padre
-  X(sino(64, 3.0), I(7) + 4, -18, .3); for (int i = 0; i < 5; i++) X(celesta(79 + 2 * i, .4, .6, {}), PA - 8 + i * 4, -24); X(tinido(2000, .8), PA + 2, -22);
+  X(sino(64, 3.0), w(7, 2) + 4, -21, .3); for (int i = 0; i < 5; i++) X(celesta(79 + 2 * i, .4, .6, {}), PA - 8 + i * 4, -24); X(tinido(2000, .8), PA + 2, -22);
   X(norm(pf(branco(2.0, 41), 30, 420).cada([](double t) { return std::exp(-t * 1.6) * (1 + .5 * std::sin(t * 23)); })), CA, -8); X(baque(1.1, 36, 9), CA, -5); X(chama_(.9, 12), CA + 2, -16); X(madeira(300, .15, 4), ND, -12); X(baque(.4, 70, 10), ND, -14);
   // K a M: o pescoco pega fogo
   coracao(I(8) + 2, PE - 6, 18, 12, -16); X(chama_(1.2, 15), PE - 4, -8); X(baque(.9, 40, 11), PE, -8); X(zunido(.35, 250, 1700, 8), VI - 9, -16); X(baque(1.0, 38, 12), VI, -7); galope(VI + 6, L1 - 2, -10, -8, 12); for (int i = 0; i < 7; i++) X(tinido(1100 + 90 * i, .25), L0 + 2 + i * (L1 - L0 - 14) / 7., -24, .3 * (i % 3 - 1)); passo_(L1 + 6, I(9) - 6, -19, 11); X(sino(69, 2.6), L1 + 4, -21);
@@ -50,8 +50,8 @@ inline void som(Mesa& M) {
   auto cordas = [&](int q0, int q1, const char* n, double g) { U.ac("cordas", arco, q0 / 15., n, max(2., (q1 - q0) / 15. - .2), como(.7, g)); };
   roda_(0, I(1), B0, A0, 0, 2); mel(0, "A5:.5! D6:.5 F6:.5 E6:.5 D6:.5 A5:.5", -20); cordas(DE, I(1), "D3 Eb3 A3", -17); roda_(I(1), I(2), {"D2"}, {"D4 Eb4 A4"}, 1, 2, true); mel(BR, "A6:.5! D7:.5 A6:.5", -21);
   cordas(I(2), FO - 4, "D2 A2 Eb3", -17); cordas(FO, I(3), "D2 G#2 D3 F3", -13); roda_(FO, I(3), {"D2"}, {"D4 F4 Ab4"}, 2, 2); roda_(I(3), CI - 8, {"D2", "Bb1"}, {"D4 F4 A4", "D4 F4 Bb4"}, 2, 2, true); mel(I(3), "D6:.25! E6:.25 F6:.5 E6:.5 D6:.5", -19); cordas(CI, CI + 40, "D2 G#2 D3", -14);
-  cordas(I(4) + 20, CH - 4, "D3 Eb3", -21); mel(CH, "D6:1! C6:.5 Bb5:1 A5:1 G5:.5 A5:1.5", -17); cordas(CH, I(6), "D3 F3 Bb3", -17); roda_(I(6), GE - 4, {"D2"}, {"D4 F4 Ab4"}, 2, 2); mel(GE, "F6:.5! E6:.5 D6:1", -18); cordas(GE, I(7), "G2 D3 Bb3", -17);
-  roda_(I(7), w(7, 8) - 4, {"Bb1", "F2"}, {"D4 F4 Bb4", "C4 F4 A4"}, 0, 0, true); mel(I(7), "F6:.5! D6:.5 F6:.5 A6:.5 G6:.5 F6:.5", -19); cordas(CA, NA - 3, "D2 Ab2 D3 F3", -13); roda_(CA, NA - 3, {"D2"}, {"D4 F4 Ab4"}, 2, 2);
+  cordas(I(4) + 20, CH - 4, "D3 Eb3", -21); mel(CH, "D6:1! C6:.5 Bb5:1 A5:1 G5:.5 A5:1.5", -17); cordas(CH, I(6), "D3 F3 Bb3", -17); roda_(I(6), GE - 4, {"D2"}, {"D4 F4 Ab4"}, 2, 2); mel(GE, "F6:.5! E6:.5 D6:1", -18); cordas(GE, I(7) - 14, "G2 D3 Bb3", -17);
+  roda_(I(7), w(7, 8) - 4, {"Bb1", "F2"}, {"D4 F4 Bb4", "C4 F4 A4"}, 0, 0, true); mel(w(7, 2), "F6:.5! D6:.5 F6:.5 A6:.5 G6:.5 F6:.5", -19); cordas(CA, NA - 3, "D2 Ab2 D3 F3", -13); roda_(CA, NA - 3, {"D2"}, {"D4 F4 Ab4"}, 2, 2);
   cordas(I(8), PE - 4, "D3 Eb3", -19); roda_(PE, L1, B0, A0, 2, 2, true); mel(L0, "D6:.25! E6:.25 F6:.25 G6:.25 A6:.5 F6:.5", -19); mel(L1, "A5:.5! D6:.5 F#6:1", -17); cordas(L1, I(9), "D3 F#3 A3", -16);
   roda_(I(9), O0, {"G2", "D2", "Bb1", "A2"}, {"D4 G4 Bb4", "D4 F4 A4", "D4 F4 Bb4", "C#4 E4 A4"}, 0, 1, true); mel(FR, "A5:.5! D6:.5 E6:.5 F6:.5 E6:.5", -19); roda_(O0, PU - 4, {"A2"}, {"C#4 E4 A4"}, 2, 2); cordas(PU, I(10), "D3 F#3 A3 D4", -15); mel(PU + 6, "F#6:.5! A6:.5 D7:1", -18);
   roda_(I(10), VC - 4, {"D2", "Bb1"}, {"D4 F4 A4", "D4 F4 Bb4"}, 0, 1, true); cordas(VC, T_P, "D3 G#3 B3", -17);
