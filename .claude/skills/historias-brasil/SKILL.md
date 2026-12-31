@@ -23,7 +23,7 @@ Duração pedida pelo dono do canal: **45 a 60 segundos** (cerca de 145 a 155 pa
 Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos números do próprio canal. São pistas, não garantias. Exemplo completo: `historias/voo375`.
 
 - Quadro 0: um objeto absurdo e uma cara, já em movimento. Nada de paisagem nem de logótipo.
-- A coisa impossível acontece antes de 1,5 s. Lugar e ano nunca numa frase ou letreiro só deles antes dos 12 s: foi aí que o público mais saiu (ver `canal/estatisticas.md`, ler antes de cada roteiro).
+- A coisa impossível acontece antes de 1,5 s. Lugar e ano nunca numa frase ou letreiro só deles antes dos 12 s: foi aí que o público mais saiu (ver `canal/estatisticas.md` na raiz do repositório, ler antes de cada roteiro).
 - Segunda frase curta que abre uma pergunta ("E foi de propósito."), respondida só perto do fim.
 - Cenário novo a cada 2 a 4 s; na mesma cena, um acontecimento novo a cada 1,5 s.
 - Fala perto de 2,5 a 3 palavras por segundo, com silêncios de dentro cortados a 0,13 s.
@@ -72,6 +72,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Em `historias/corposeco-longo`: vila colonial, trilha na mata, placas de cidades, jabuticabeira, rio com placa, deserto, sala de aula com quadro, fogueira, gruta, chuva e jornal em `base.hpp`; Unhudo, Pedro com o balaio e vara de marmelo
 - Em `historias/corposeco` (lenda do Corpo-Seco, final em anel): `seca` (árvore morta com raízes), `cemiterio` com `cova` aberta ou tapada (dia, tarde, noite), céu com portão, inferno com `fogo`, caminhão dos bombeiros, `caverna`, serra com placa em `lugares.hpp`; o monstro de casca `seco` (olhos e boca de 0 a 1), `abraco` (dois braços que fecham sobre a lente), `tua_mao` que seca, `torroes` em `personagens.hpp`. Lenda conta-se com "diz a lenda", "contam", "dizem", e a descrição diz que é folclore
 - Em `historias/pisadeira` (lenda da Pisadeira, final em anel): casa em corte com telhado e buraco (`quarto`, `telhado`), rua colonial mineira de dia (`casarao`, `igreja`), cozinha com fogão a lenha (`cozinha`), laboratório do sono, cabana de troncos e quarto japonês em `lugares.hpp`; `dorme(...)` (pessoa deitada de lado para a lente, com colcha que afunda), `cara_velha`, `unhas`, `cabelo_bravo` e `pezao` em `personagens.hpp`; passos em telha (`telha_`) e respiração (`sopro_`) em `som.hpp`
+- Em `historias/mula` (Mula sem Cabeça, final em anel): `Mula` de perfil ou de frente que galopa, empina, chora e perde o freio, com `labareda` no pescoço e `freio` que se arranca (`mula.hpp`); perseguição de frente para a câmera, boneco de bruços (`brucos`), `gola_padre`, raio e rua com igreja (`plano.hpp`); galope, choro e labareda em `som.hpp`. **Molde para o próximo em anel:** `gera_tempos.py` lê o roteiro e as palavras alinhadas, e as cenas marcam-se por `I(frase)` e `w(frase, palavra)`: voz nova já não obriga a refazer as marcas
 
 ## Correções que já custaram uma prova
 
@@ -104,6 +105,10 @@ Só quando o dono do canal pedir um vídeo longo; o normal são shorts. Exemplo 
 - Texto por volta de 900 palavras, 1 cena a cada 4 a 5 s, e no fim 9 s sem fala para o ecrã final do YouTube.
 - Título com câmera: aponte para z perto de 1,3 a 1,6, para o chapéu não ficar debaixo das letras.
 - `capa/` faz a miniatura com um quadro do próprio filme.
+
+## Short mais rápido
+
+`motor_vertical.sh DEST` faz uma cópia do motor em 1080 x 1920 com o cenário leve. `MOTOR=DEST CENARIO=.667 SALTA=1 historias/PASTA/anel.sh final` leva cerca de um terço do tempo. Provas e `medir` também correm em `DEST/historia.sh`.
 
 ## Trocar só a voz
 

@@ -35,13 +35,27 @@ Curva (segundo: %):
 - Césio: a pesquisa dá 10% das vistas no total e 24% nas últimas 48 h.
 - Corpo-Seco parou aos 3.000 perto das 19 h e depois subiu a 8.000: não julgar um short no primeiro dia.
 
+## Leitura de 2026-12-31, 14:22 (separador Interação)
+
+| Vídeo | Duração | No ar | Vistas ativas | Continuaram a ver | % média / tempo | Gostos | Partilhas |
+|---|---|---|---|---|---|---|---|
+| Pisadeira | 54 s | 19 h | 1.900 | 74,2% | 76% / 0:41 | 31 (1,6%) | 1 |
+| Césio | 57 s | 66 h | 1.400 | 68,8% | 68% / 0:39 | 58 (4,1%) | 2 |
+
+Curva do Césio (segundo: %): 0:129, 3:117, 5:109, 8:99, 10:95, 12:89, 14:83, 16:76, 18:72, 20:69, 25:66, 30:62, 40:58, 50:55, 52:52, 53:49, 54:45, 55:39, 56:33. A da Pisadeira ainda não estava pronta.
+
+- **Correção:** a Pisadeira não ia ao ritmo do Corpo-Seco. As 3.100 eram vistas totais; em vistas ativas tem 1.900 às 19 h, contra cerca de 3.000 do Corpo-Seco à mesma idade (perto de 60%).
+- "Continuaram a ver": Corpo-Seco 76,8, Pisadeira 74,2, Césio 68,8, Avião 68,1, Máscaras 60,3, Rinoceronte 55,2. Os três que falam com "você" na abertura são os três primeiros.
+- Césio, dos 10 aos 18 s: a queda acelera na explicação de onde vinha o pó (hospital, prédio, catadores). Outra vez contexto.
+- Césio, dos 52 aos 56 s: 52 para 33, em cima de "guarda essa regra, e manda pra quem você ama". Frase de despedida ou pedido no fim manda as pessoas embora e estraga o loop.
+
 ## Regras que saem daqui
 1. **Sem letreiro de lugar e ano nos primeiros 12 s.** O ano entra dentro de uma frase de ação ou numa placa da cena, nunca numa frase só dele.
 2. **Dos 5 aos 10 s, uma segunda surpresa**, maior que a primeira. Nada de contexto.
 3. **Quadro 0 com movimento e perigo**, legível sem som. O melhor "continuaram a ver" foi o do avião a virar.
 4. **Falar com "você" dentro da história**, em vez de "em tal ano, um homem...".
 5. **Final em loop** e 45-60 s: manter.
-6. **Uma razão para partilhar** dita no fim ou a meio (o que o público faria, de onde é).
+6. **Uma razão para partilhar dentro da história** (uma injustiça, uma escolha: "você teria coragem?"), nunca um pedido no fim. A última frase é curta, continua a história e emenda na primeira.
 7. **Nada de "Diz a lenda que", "em vida" ou passado explicado antes dos 15 s.** Dos 8 aos 12 s, a ameaça avança mais um passo contra "você".
 8. **45 a 48 s** (dentro dos 45-60 pedidos): cortar a segunda versão ou o segundo lugar.
 9. Um susto ou reviravolta novo por volta dos 30 s.
