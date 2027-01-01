@@ -73,6 +73,7 @@ Tirado dos shorts mais vistos do género (vistas e capas públicas) e dos númer
 - Em `historias/corposeco` (lenda do Corpo-Seco, final em anel): `seca` (árvore morta com raízes), `cemiterio` com `cova` aberta ou tapada (dia, tarde, noite), céu com portão, inferno com `fogo`, caminhão dos bombeiros, `caverna`, serra com placa em `lugares.hpp`; o monstro de casca `seco` (olhos e boca de 0 a 1), `abraco` (dois braços que fecham sobre a lente), `tua_mao` que seca, `torroes` em `personagens.hpp`. Lenda conta-se com "diz a lenda", "contam", "dizem", e a descrição diz que é folclore
 - Em `historias/pisadeira` (lenda da Pisadeira, final em anel): casa em corte com telhado e buraco (`quarto`, `telhado`), rua colonial mineira de dia (`casarao`, `igreja`), cozinha com fogão a lenha (`cozinha`), laboratório do sono, cabana de troncos e quarto japonês em `lugares.hpp`; `dorme(...)` (pessoa deitada de lado para a lente, com colcha que afunda), `cara_velha`, `unhas`, `cabelo_bravo` e `pezao` em `personagens.hpp`; passos em telha (`telha_`) e respiração (`sopro_`) em `som.hpp`
 - Em `historias/mula` (Mula sem Cabeça, final em anel): `Mula` de perfil ou de frente que galopa, empina, chora e perde o freio, com `labareda` no pescoço e `freio` que se arranca (`mula.hpp`); perseguição de frente para a câmera, boneco de bruços (`brucos`), `gola_padre`, raio e rua com igreja (`plano.hpp`); galope, choro e labareda em `som.hpp`. **Molde para o próximo em anel:** `gera_tempos.py` lê o roteiro e as palavras alinhadas, e as cenas marcam-se por `I(frase)` e `w(frase, palavra)`: voz nova já não obriga a refazer as marcas
+- Em `historias/mapinguari` (Mapinguari, final em anel): mata amazônica de dia ou de noite (`selva`, com largura do caminho) e clareira com casa (`clareira`); `Mapi`, gigante peludo de um olho com boca na barriga (também serve de preguiça gigante), pelo que mexe (`pelo_`), `ondas` de grito, `fedor`, `tonto`, `mira_`, `balao_` e `arma`; grito, rugido e passo molhado em `som.hpp`. Passagens na vertical só existem com `viga` e `tijolo`. Close num boneco: câmera quase nivelada, porque a escala vem da profundidade do pé
 
 ## Correções que já custaram uma prova
 
@@ -110,7 +111,7 @@ Só quando o dono do canal pedir um vídeo longo; o normal são shorts. Exemplo 
 
 `motor_vertical.sh DEST` faz uma cópia do motor em 1080 x 1920 com o cenário leve e as acelerações de `motor_rapido.py`. Depois: `MOTOR=DEST CENARIO=.667 SALTA=1 historias/mapinguari/anel.sh final` (o `anel.sh` a copiar é esse: renderiza o anel e codifica uma só vez). Provas e `medir` também correm em `DEST/historia.sh`.
 
-O que demorava, medido em quadros da Mula (4 núcleos): mata 3,67 → cerca de 1,7 s por quadro; rua 1,84 → cerca de 0,95. Imagem igual: diferença média abaixo de 0,03 em 255.
+O que demorava, medido em quadros da Mula (4 núcleos): mata 3,67 → cerca de 1,7 s por quadro; rua 1,84 → cerca de 0,95. Imagem igual: diferença média abaixo de 0,03 em 255. Filme inteiro: o Mapinguari (1402 quadros, quase todo na mata) levou 65 min; a Mula, no motor antigo, cerca de 108.
 
 - A árvore de triângulos saía mal dividida por causa de uma caixa vazia. Corrigir uma linha foi o maior ganho. Uma árvore única de 8 lados foi testada e não ganhou nada a mais.
 - Mais processos ao mesmo tempo não ajudam: os núcleos já vão a 90%. Gerar voz durante o render atrasa os dois.
