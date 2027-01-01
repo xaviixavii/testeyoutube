@@ -108,7 +108,12 @@ Só quando o dono do canal pedir um vídeo longo; o normal são shorts. Exemplo 
 
 ## Short mais rápido
 
-`motor_vertical.sh DEST` faz uma cópia do motor em 1080 x 1920 com o cenário leve. `MOTOR=DEST CENARIO=.667 SALTA=1 historias/PASTA/anel.sh final` leva cerca de um terço do tempo. Provas e `medir` também correm em `DEST/historia.sh`.
+`motor_vertical.sh DEST` faz uma cópia do motor em 1080 x 1920 com o cenário leve e as acelerações de `motor_rapido.py`. Depois: `MOTOR=DEST CENARIO=.667 SALTA=1 historias/mapinguari/anel.sh final` (o `anel.sh` a copiar é esse: renderiza o anel e codifica uma só vez). Provas e `medir` também correm em `DEST/historia.sh`.
+
+O que demorava, medido em quadros da Mula (4 núcleos): mata 3,67 → cerca de 1,7 s por quadro; rua 1,84 → cerca de 0,95. Imagem igual: diferença média abaixo de 0,03 em 255.
+
+- A árvore de triângulos saía mal dividida por causa de uma caixa vazia. Corrigir uma linha foi o maior ganho. Uma árvore única de 8 lados foi testada e não ganhou nada a mais.
+- Mais processos ao mesmo tempo não ajudam: os núcleos já vão a 90%. Gerar voz durante o render atrasa os dois.
 
 ## Trocar só a voz
 
