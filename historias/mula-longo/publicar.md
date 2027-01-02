@@ -16,7 +16,18 @@ Quem era a moça por trás do fogo, a rainha do cemitério e os três jeitos de 
 Na lenda, ela corre sete povoados até o sol nascer, com um freio de ferro preso numa boca que não existe. Deitar de bruços e esconder unhas, dentes e tudo que brilha é o que o povo manda fazer. E dá pra salvar: quem tem coragem de arrancar o freio, quebra a maldição. Só que ela só fica quebrada enquanto essa pessoa estiver viva.
 
 Capítulos:
-@@CAP@@
+00:00 Ferro batendo na pedra
+00:32 Uma quinta-feira no povoado
+00:56 A noite em que ela passou
+01:17 A moça na beira da estrada
+01:35 Ela e o padre
+01:47 A encruzilhada
+01:58 O que aconteceu com o padre
+02:11 A rainha do cemitério
+02:46 Os três jeitos de salvar
+03:14 Meia-noite na encruzilhada
+03:51 O preço
+04:09 A última quinta-feira
 
 É folclore brasileiro: não há prova de que tenha acontecido. As regras (o freio, a agulha, as sete maldições do padre, o preço) vêm da tradição; o povoado, a velha, as falas e a história de "você" são dramatização. Cada região conta de um jeito: nem todas falam da quinta-feira, e a lenda tem parentes na Argentina (Almamula) e no México (Malora).
 
