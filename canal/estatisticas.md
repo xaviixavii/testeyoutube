@@ -66,6 +66,18 @@ Vistas por hora no ar: 4h 0,9 mil, 8h 2,0, 12h 2,6, 16h 2,9, 20h 4,9, 24h 7,8, 2
 - A paragem das 10 às 16 h no ar calha entre as 4 h e as 10 h da manhã no fuso do Studio: pode ser só o Brasil a dormir.
 - Zero partilhas em 10 mil vistas, com mais gostos do que nunca: gostam, mas não mandam a ninguém. É o ponto mais fraco.
 
+### Pisadeira, 2027-01-02, 02:00 (54 h no ar)
+
+3.300 vistas ativas, 75,9% continuaram a ver, 75% / 0:40, 56 gostos (1,7%), 1 partilha.
+Curva (segundo: %): 0:140, 3:125, 5:117, 8:107, 10:103, 12:101, 14:97, 16:95, 20:86, 24:77, 28:73, 32:64, 36:57, 40:55, 44:52, 48:48, 52:44, 53:38.
+Vistas: 8h 1,6 mil, 16h 1,7, 20h 2,1, 24h 2,8, 28h 3,1, depois quase parada.
+
+- Abertura igual à da Mula (75,9 contra 75,5 a ficar) e início melhor: dos 5 aos 12 s perde 14%, a menor queda medida. Ataque passo a passo contra "você".
+- **O meio separa os dois:** dos 16 aos 36 s a Pisadeira perde 40% e a Mula 19%. Caem ali a descrição da velha no interior de Minas (16-24 s: 95 para 77) e a explicação da paralisia do sono (28-36 s: 73 para 57). Na Mula, no mesmo trecho, a história continua (choro, padre, maldição).
+- Gostos 1,7% contra 4,2%.
+- As duas pararam de madrugada e retomaram perto das 10-11 h do Studio, com horas de publicação diferentes: reforça a ideia do Brasil a dormir.
+- No Baile, ver a curva dos 24 aos 30 s ("Em Arapoti, no Paraná..."): é lá o risco.
+
 ## Regras que saem daqui
 1. **Sem letreiro de lugar e ano nos primeiros 12 s.** O ano entra dentro de uma frase de ação ou numa placa da cena, nunca numa frase só dele.
 2. **Dos 5 aos 10 s, uma segunda surpresa**, maior que a primeira. Nada de contexto.
@@ -75,7 +87,7 @@ Vistas por hora no ar: 4h 0,9 mil, 8h 2,0, 12h 2,6, 16h 2,9, 20h 4,9, 24h 7,8, 2
 6. **Uma razão para partilhar dentro da história** (uma injustiça, uma escolha: "você teria coragem?"), nunca um pedido no fim. A última frase é curta, continua a história e emenda na primeira.
 7. **Nada de "Diz a lenda que", "em vida" ou passado explicado antes dos 15 s.** Dos 8 aos 12 s, a ameaça avança mais um passo contra "você".
 8. **45 a 48 s** (dentro dos 45-60 pedidos): cortar a segunda versão ou o segundo lugar.
-9. Um susto ou reviravolta novo por volta dos 30 s.
+9. Um susto ou reviravolta novo por volta dos 30 s. **Dos 15 aos 36 s, só história:** nada de ciência, outros países ou descrição de como é o monstro. O que for facto vai para a descrição do vídeo.
 10. Mudar uma coisa de cada vez e comparar após 48 h.
 
 ## Género (437 Shorts de 16 canais, 2026-12-28)
