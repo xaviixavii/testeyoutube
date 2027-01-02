@@ -49,6 +49,23 @@ Curva do Césio (segundo: %): 0:129, 3:117, 5:109, 8:99, 10:95, 12:89, 14:83, 16
 - Césio, dos 10 aos 18 s: a queda acelera na explicação de onde vinha o pó (hospital, prédio, catadores). Outra vez contexto.
 - Césio, dos 52 aos 56 s: 52 para 33, em cima de "guarda essa regra, e manda pra quem você ama". Frase de despedida ou pedido no fim manda as pessoas embora e estraga o loop.
 
+## Leitura de 2027-01-02, 01:59 (separador Interação)
+
+| Vídeo | Duração | No ar | Vistas ativas | Continuaram a ver | % média / tempo | Gostos | Partilhas |
+|---|---|---|---|---|---|---|---|
+| Mula sem Cabeça | 48 s | 32 h | 10.200 | 75,5% | 78% / 0:38 (0:41 no cartão do topo) | 427 (4,2%) | 0 |
+
+Curva da Mula (segundo: %): 0:149, 3:120, 5:115, 8:105, 10:95, 12:89, 14:86, 16:83, 20:81, 24:78, 30:73, 36:67, 40:63, 44:61, 46:57, 48:49.
+Vistas por hora no ar: 4h 0,9 mil, 8h 2,0, 12h 2,6, 16h 2,9, 20h 4,9, 24h 7,8, 28h 9,3, 30h 9,9.
+
+- Melhor short até aqui: às 32 h passa o Corpo-Seco às 48 h (8.100).
+- Dos 5 aos 12 s perde 23% (Corpo-Seco 21%, Rinoceronte 42%). Abrir sem lugar nem ano voltou a resultar.
+- **Hipótese enfraquecida:** dos 8 aos 11 s a Mula perde 12%, como o Corpo-Seco, e ali não tem contexto, só perigo. Essa parte da queda pode ser a saída normal de quem decide não ficar.
+- 48 s em vez de 55 s: a % média ficou igual (78 contra 77). Encurtar não prejudicou nem ajudou de forma visível.
+- Dos 14 aos 30 s (choro, "já foi gente", padre) a curva quase não cai: 86 para 73. A reviravolta segura.
+- A paragem das 10 às 16 h no ar calha entre as 4 h e as 10 h da manhã no fuso do Studio: pode ser só o Brasil a dormir.
+- Zero partilhas em 10 mil vistas, com mais gostos do que nunca: gostam, mas não mandam a ninguém. É o ponto mais fraco.
+
 ## Regras que saem daqui
 1. **Sem letreiro de lugar e ano nos primeiros 12 s.** O ano entra dentro de uma frase de ação ou numa placa da cena, nunca numa frase só dele.
 2. **Dos 5 aos 10 s, uma segunda surpresa**, maior que a primeira. Nada de contexto.
